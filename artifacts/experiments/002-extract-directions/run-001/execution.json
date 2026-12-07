@@ -18,7 +18,7 @@
     "analysis-checks.json": "ea0b31918e59ab478f9cba29ae1d75fbd49b1a77eed3f557e9bef8bec61fe80b",
     "validation-projections.json": "6f56a09ab3b420f9786419032750412b316ce8158d81073e35f1130a5a115ab6",
     "metadata.json": "5d699aa4e5b170983ad66590badc3b458b71f8de68e860e960a77838fd43a879",
-    "candidate-metrics.csv": "0acd215826fea6aacc6f215f875214f3930d526bc2c85987f6dc93bb80c4335f"
+    "candidate-metrics.csv": "1c54592015563c7aa0d8d9e78753161ac89cfa703581ab9eb4ec3b2b575a2fbd"
   },
   "operational_notes": [
     "Initial package installation on the shared /workspace volume was too slow and timed out. It was stopped, then succeeded using a temporary environment on local /tmp disk. Analysis outputs stayed on /workspace until verified download.",
