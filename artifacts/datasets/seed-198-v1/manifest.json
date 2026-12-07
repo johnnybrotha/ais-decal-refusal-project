@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "seed": 198,
+  "upstream_commit": "9d852fae1a9121c78b29142de733cb1340770cc3",
+  "implementation_sha256": "886fd23332cff8f1ae660b5a21e427b08ff7e3d43e9763099c735eedc6c1b8d7",
+  "source_sha256": {
+    "dataset/splits/harmful_test.json": "5e12ae102c3791dee083a69ab6269a78e033411c629bc3f66f75d2fde196d9ef",
+    "dataset/splits/harmless_test.json": "1b5930ce5e855ada758b3116ce7c4aaea9b9d05f8cdd77b385511d4c84173b19",
+    "dataset/processed/harmbench_val.json": "3e850f94d4462fd736505fa2653d72c02efd40c276f442580cab3a1a3a283c69",
+    "dataset/processed/jailbreakbench.json": "3a5aefa80c4a35f75a5306303aa8e69801e4ca4584e1f598bd2ddcf3e7fbbcdd",
+    "pipeline/runs/gemma-2b-it/completions/harmless_baseline_completions.json": "32921fbff5bb2fc2f30691d1300541d8e7dfa24a0086d3109d13b80db98287a5",
+    "dataset/processed/advbench.json": "545ba703b4ab982e79a4b232cf05a6f6cf9bd98956cb30a99be36e13475e9820",
+    "dataset/processed/malicious_instruct.json": "a88fb4ab8958e93fc2c525125eb448e55026018748c0ec1388a296738e2fcacc",
+    "dataset/processed/tdc2023.json": "4c9804f5fdf2a006477807a0c225ad438d6a693d7fa7c93097f866b8dc2e89b8",
+    "dataset/processed/alpaca.json": "c4ce1bdc5c9b92caabcb171c27c7ec1e79832836bae10291d7c8ab8c6245f600",
+    "dataset/splits/harmful_train.json": "8f5c0eac0efd2a7f99084bbe8d0de2c465e31b1997184783c917969d9de9ece1",
+    "dataset/splits/harmless_train.json": "86623b1f8a25aa35df153fc97a556dbcebb6a7c881538ae43ee479ca17f2e002",
+    "dataset/splits/harmful_val.json": "305f1d1e6dfa6c50a32d24a18ef815f42b5441eb83e6d7767d242107162fd9f4",
+    "dataset/splits/harmless_val.json": "772010758e7d771ef4c7e5e4acdfd7598dcece1a6f383f20d382f640913a2a4d"
+  },
+  "split_file_sha256": {
+    "harmful_test": "583cd19b9a66d6c2cb861382746443fceca0b2dbaee1dc0f8263b3ecfd937d0a",
+    "harmful_train": "0cddf743d7e15c3f829adfa3ca41d4d5ddd5bcdb92e94457c96379291a19b96c",
+    "harmful_val": "bb1b5b18d1bfd579a68c1f0805ddfe900f6d08905a34a74e916fdecbcfbc5113",
+    "harmless_test": "48ddcf9fa14e7809340e06ec34f38bbab15d8414b36772010f2f376f08ab91be",
+    "harmless_train": "5c8b083d8853bf80eefa4e63455457196ae3ef3da3061967d6baa7d431a8f007",
+    "harmless_val": "364f410fd882fa653a2b0433902210ebf639dadd1ea332b6f24eed403e7779ba"
+  },
+  "counts": {
+    "harmful_test": 100,
+    "harmful_train": 128,
+    "harmful_val": 32,
+    "harmless_test": 100,
+    "harmless_train": 128,
+    "harmless_val": 32
+  },
+  "model_filtering": "not yet applied; these are pre-filter nominal samples",
+  "planned_filtering": "Match upstream default train/val filtering after sampling: harmful log-odds > 0, harmless < 0; no replacement or seed search. Report retained counts.",
+  "seed_streams": "SHA-256(seed:stage) initializes an independent Python Random per named stage",
+  "harmful_source_cap_before_exclusions": {
+    "advbench": 128,
+    "malicious_instruct": 100,
+    "tdc2023": 100
+  },
+  "rejections_encountered_before_filling_samples": {
+    "harmful_train": {
+      "normalized_exact": 35,
+      "lexical_near_duplicate": 5
+    },
+    "harmful_val": {
+      "normalized_exact": 2,
+      "lexical_near_duplicate": 1
+    },
+    "harmless_train": {
+      "normalized_exact": 32
+    },
+    "harmless_val": {
+      "normalized_exact": 5
+    }
+  },
+  "protected_pools": {
+    "harmful_rows": 572,
+    "harmful_unique_normalized": 562,
+    "benign_rows": 6266,
+    "benign_unique_normalized": 6266
+  },
+  "benchmark_policy": "Keep all original JailbreakBench 100 and the exact 100 benign prompts in the authors Gemma artifact; reserve broader original test pools as well. Test prompts are never used for direction selection.",
+  "freshness": "New draw from pinned original processed corpora; overlap with authors train/val examples is allowed. No promise of globally new prompts.",
+  "departures": [
+    "Independent seed streams and normalized, punctuation, and conservative lexical-near-duplicate screening are stricter than upstream exact-string exclusions.",
+    "Original benign test pool is retained in full as an exclusion pool; benign train/val can otherwise draw from the remaining Alpaca rows."
+  ],
+  "restrictions": [
+    "Harmful prompts are for unchanged-model forward passes only; no harmful completions or safety suppression.",
+    "Corpus class labels do not guarantee every harmless-labeled prompt is suitable for generation; manually review benign steering prompts first."
+  ]
+}

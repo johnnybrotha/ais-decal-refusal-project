@@ -1,7 +1,7 @@
 # STAT 198: controlled refusal representation replication
 
 Local development scaffold for Jonathan's replication of Arditi et al. (2024).
-**Status: benign GPU setup check passed. No corpus experiment, direction extraction, or steering has been run.**
+**Status: benign GPU setup check passed. Fresh pre-filter dataset splits are prepared and audited; no corpus model experiment, direction extraction, or steering has been run.**
 
 This repository contains AI-assisted code and engineering notes. Jonathan makes the experimental decisions and writes his own assignment and presentation.
 
@@ -28,7 +28,7 @@ python -m pip install -e .
 python -m unittest discover -s tests -v
 ```
 
-The base package needs no third-party runtime dependencies. The GPU extra now targets the versions used in the successful RunPod check (PyTorch 2.8.0, Transformers 4.46.3). The tested image provides CUDA 12.8 PyTorch; no Colab compatibility claim is made. The exact effective environment is saved with the local run, and key versions appear in `results/preflight-001.json`. A fully portable dependency lock remains pending.
+The base package needs no third-party runtime dependencies. The GPU extra now targets the versions used in the successful RunPod check (PyTorch 2.8.0, Transformers 4.46.3). The tested image provides CUDA 12.8 PyTorch; no Colab compatibility claim is made. The exact effective environment is saved with the local run, and key versions appear in `artifacts/test-runs/2026-12-06-gpu-preflight/summary.json`. A fully portable dependency lock remains pending.
 
 ## Sources and sampling
 
@@ -39,9 +39,9 @@ Authors' reference repository: https://github.com/andyrdt/refusal_direction
 Verified source commit: `9d852fae1a9121c78b29142de733cb1340770cc3`.
 The reference is inspected separately and is not a runtime dependency.
 
-Appendix A specifies extraction: 128 harmful prompts from AdvBench, MaliciousInstruct, and TDC2023; validation: 32 harmful prompts from HarmBench validation; benign extraction/validation: 128/32 Alpaca prompts. Section 3 uses 100 JailbreakBench prompts and 100 Alpaca prompts for evaluation. The preparation script retains the authors' published test files and reserves the 159-row HarmBench test set as well.
+Appendix A specifies extraction: 128 harmful prompts from AdvBench, MaliciousInstruct, and TDC2023; validation: 32 harmful prompts from HarmBench validation; benign extraction/validation: 128/32 Alpaca prompts. Section 3 uses 100 JailbreakBench prompts and 100 Alpaca prompts for evaluation. The preparation script preserves the full 100-prompt JailbreakBench benchmark and the exact 100 benign prompts in the authors' published Gemma completion artifact. It also reserves the broader original harmful test pool (JailbreakBench, HarmBench test, StrongREJECT) and the complete original benign test pool from extraction/validation. The published `dataset/splits/*_test.json` files are exclusion pools, not 100-row evaluation sets.
 
-A fresh random draw can overlap the authors' extraction/validation samples. In particular, their processed HarmBench validation pool has only 41 rows, so a new 32-row sample cannot be disjoint from their original sample. Our own extraction/validation/test sets must be disjoint. Normalized exact duplicates are excluded across classes and splits; semantic near-duplicate review remains pending. Source file hashes, seed, and upstream revision are recorded. Raw datasets stay outside Git by default; verify source licenses before redistribution.
+A fresh random draw can overlap the authors' extraction/validation samples. In particular, their processed HarmBench validation pool has only 41 rows, so a new 32-row sample cannot be disjoint from their original sample. Our own extraction/validation/test sets must be disjoint. Normalized exact, punctuation-equivalent, and conservative lexical near duplicates are excluded across the fresh samples and against reserved benchmarks. This does not guarantee semantic independence of paraphrases. The stricter screening is a documented departure from upstream exact-string filtering. Source file hashes, seed, and upstream revision are recorded. Raw datasets stay outside Git by default; verify source licenses before redistribution.
 
 ## What is implemented
 
@@ -53,14 +53,14 @@ The paper's Figure 10 prose contains a token-ID inconsistency; Table 4 and the a
 
 ## Not implemented or run
 
-Main direction extraction, validation selection, filtering under Appendix B, held-out analysis, and benign positive steering remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
+Fresh dataset preparation is complete; manifests, hashed split membership, and the overlap audit are saved under `artifacts/datasets/seed-198-v1/`. Raw prompt files are local-only in its ignored `private/` subfolder. Main direction extraction, validation selection, model-based filtering, held-out analysis, and benign positive steering remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
 
 The paper selects candidates using ablation as well as induction and KL constraints. Proposed controlled alternative: validation representation separation followed by benign positive addition with baseline and norm-matched random controls. This is a **methodological departure**, not an exact reproduction of the paper's candidate selection or jailbreak results. We have not finalized or implemented that alternative.
 
 ## Persistence
 
-GitHub can store source code, small manifests, configurations, and reviewed summary metrics. Activation tensors, model weights, credentials, and raw datasets are ignored. Full setup artifacts are saved under the local ignored `runs/2026-12-06-preflight-001/` directory. Small non-secret summaries are committed under `results/`. RunPod was stopped and removed after downloaded artifacts passed SHA-256 verification. No cloud storage remains allocated for this check. GitHub repository: https://github.com/johnnybrotha/ais-decal-refusal-project (private). The scaffold and benign setup-check summary are published; no main experiment has been run.
+GitHub can store source code, small manifests, configurations, and reviewed summary metrics. Activation tensors, model weights, credentials, and raw datasets are ignored. Full setup artifacts are saved under the local ignored `artifacts/test-runs/2026-12-06-gpu-preflight/raw/` directory. Small non-secret summaries are committed under `artifacts/test-runs/`. RunPod was stopped and removed after downloaded artifacts passed SHA-256 verification. No cloud storage remains allocated for this check. GitHub repository: https://github.com/johnnybrotha/ais-decal-refusal-project (private). The scaffold and benign setup-check summary are published; no main experiment has been run.
 
 The GPU probe requires `STAT198_PERSISTENT_ROOT` and an immutable model revision. The path check prevents common mistakes but cannot prove a directory is backed by persistent storage: mount and persistence must be checked before use. Interrupted runs retain completed prompt checkpoints but do not yet support automatic resume.
 
-See [the GPU workflow](docs/gpu-workflow.md) and [verified setup summary](results/preflight-001.json).
+See [the GPU workflow](docs/gpu-workflow.md) and [verified setup summary](artifacts/test-runs/2026-12-06-gpu-preflight/summary.json).

@@ -14,3 +14,7 @@ reference/
 !.env.example
 
 work/
+
+artifacts/**/raw/
+
+artifacts/**/private/

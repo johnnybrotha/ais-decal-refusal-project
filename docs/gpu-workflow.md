@@ -12,7 +12,7 @@ Jonathan chose RunPod to allow terminal operation while keeping all development 
 - Chat template tokens agreed exactly with the tokenizer's template. Recorded suffix: end-of-turn, newline, start-of-turn, model, newline.
 - Inputs to all 18 decoder blocks were captured at the five suffix positions. Each token vector has 2048 components. Tensor axes are `[prompt, suffix_position, zero_based_layer, hidden_dimension]`.
 - Hook captures matched Transformers hidden states exactly. Recording hooks left the next-token logits exactly unchanged. All captured values were finite.
-- The GPU runner serialized and reloaded tensors, then local SHA-256 checks verified the downloaded artifacts. Raw files are under `runs/2026-12-06-preflight-001/`; a small summary is committed under `results/`.
+- The GPU runner serialized and reloaded tensors, then local SHA-256 checks verified the downloaded artifacts. Raw files are under `artifacts/test-runs/2026-12-06-gpu-preflight/raw/`; a small summary is committed under `artifacts/test-runs/`.
 - The Pod was stopped, then removed after backup verification. No Pods remain. No remote model cache is retained; redownloading is inexpensive compared with retaining idle storage for this project.
 
 ## Access and cost controls
@@ -26,7 +26,7 @@ Jonathan chose RunPod to allow terminal operation while keeping all development 
 
 ## Next session
 
-Review the extraction/validation/test sampling policy with Jonathan before preparing the datasets. The initial timing benchmark used synthetic benign inputs at 128 and 256 tokens, batch sizes 1 and 4; it does not establish runtime for longer corpus prompts, generation, or candidate selection.
+Fresh extraction/validation sets and the two original evaluation benchmarks are prepared under `artifacts/datasets/seed-198-v1/`. Review the data manifest with Jonathan before applying model-based filtering or extracting directions. The initial timing benchmark used synthetic benign inputs at 128 and 256 tokens, batch sizes 1 and 4; it does not establish runtime for longer corpus prompts, generation, or candidate selection.
 
 Use `python -m stat198.smoke --out <new-output-directory> --revision <full-model-commit>` for the verified setup check. Dependencies and `HF_TOKEN` must already be available. The command performs CUDA forward passes only. Outputs must be backed up outside the Pod before removal.
 
