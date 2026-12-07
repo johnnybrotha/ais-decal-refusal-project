@@ -15,7 +15,7 @@ def run(data, out, revision, limit):
     import torch
     from transformers import AutoTokenizer, AutoModelForCausalLM
     if not torch.cuda.is_available():
-        raise RuntimeError("This workflow requires a Colab CUDA GPU")
+        raise RuntimeError("This workflow requires a CUDA GPU")
     # Refuse ephemeral storage: user must mount Drive or specify another persistent mount.
     root = Path(os.environ["STAT198_PERSISTENT_ROOT"]).resolve()
     out = out.resolve()

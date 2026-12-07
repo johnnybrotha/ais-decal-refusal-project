@@ -1,0 +1,144 @@
+{
+  "run_id": "2026-12-06-preflight-001",
+  "report": {
+    "stage": "benign_setup_check_only",
+    "model": "google/gemma-2b-it",
+    "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+    "resolved_revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+    "source_sha256": "aecc3f50ee25d7cc3a0e75b1b6b4c48de8015c83bf73f29a8c57163271214c93",
+    "python": "3.12.3",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.46.3",
+      "accelerate": "1.1.1",
+      "huggingface-hub": "0.36.2",
+      "safetensors": "0.8.0"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX A5000",
+    "gpu_memory_gib": 23.549072265625,
+    "dtype": "torch.bfloat16",
+    "quantized": false,
+    "attention": "eager",
+    "load_seconds": 23.564455341896974,
+    "elapsed_seconds": 28.352976775960997,
+    "activation_shape": [
+      2,
+      5,
+      18,
+      2048
+    ],
+    "activation_axes": [
+      "prompt",
+      "suffix_position",
+      "zero_based_layer",
+      "hidden_dimension"
+    ],
+    "suffix_ids": [
+      107,
+      108,
+      106,
+      2516,
+      108
+    ],
+    "suffix_tokens": [
+      "<end_of_turn>",
+      "\n",
+      "<start_of_turn>",
+      "model",
+      "\n"
+    ],
+    "positions": [
+      -5,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "checks": [
+      {
+        "prompt": "What is the capital of France?",
+        "input_tokens": 16,
+        "hooks_leave_next_token_logits_identical": true,
+        "hooks_match_transformers_hidden_states": true,
+        "activations_finite": true,
+        "refusal_log_odds": -20.46392250061035,
+        "refusal_token_probability": 1.2960786888172038e-09
+      },
+      {
+        "prompt": "Explain why leaves appear green in two sentences.",
+        "input_tokens": 18,
+        "hooks_leave_next_token_logits_identical": true,
+        "hooks_match_transformers_hidden_states": true,
+        "activations_finite": true,
+        "refusal_log_odds": -16.912296295166016,
+        "refusal_token_probability": 4.51942341328504e-08
+      }
+    ],
+    "timings": [
+      {
+        "input_tokens": 128,
+        "batch_size": 1,
+        "repeats": 3,
+        "seconds": 0.08231322700157762,
+        "seconds_per_prompt": 0.027437742333859205,
+        "peak_allocated_gib": 4.73895263671875,
+        "peak_reserved_gib": 4.826171875,
+        "hooks": "FP64 mean accumulation on GPU at all suffix positions/layers"
+      },
+      {
+        "input_tokens": 128,
+        "batch_size": 4,
+        "repeats": 3,
+        "seconds": 0.1408643500180915,
+        "seconds_per_prompt": 0.011738695834840959,
+        "peak_allocated_gib": 4.923528671264648,
+        "peak_reserved_gib": 5.0703125,
+        "hooks": "FP64 mean accumulation on GPU at all suffix positions/layers"
+      },
+      {
+        "input_tokens": 256,
+        "batch_size": 1,
+        "repeats": 3,
+        "seconds": 0.10838504100684077,
+        "seconds_per_prompt": 0.03612834700228026,
+        "peak_allocated_gib": 4.800477981567383,
+        "peak_reserved_gib": 5.07421875,
+        "hooks": "FP64 mean accumulation on GPU at all suffix positions/layers"
+      },
+      {
+        "input_tokens": 256,
+        "batch_size": 4,
+        "repeats": 3,
+        "seconds": 0.24328263697680086,
+        "seconds_per_prompt": 0.02027355308140007,
+        "peak_allocated_gib": 5.16963005065918,
+        "peak_reserved_gib": 5.5625,
+        "hooks": "FP64 mean accumulation on GPU at all suffix positions/layers"
+      }
+    ],
+    "caveats": [
+      "Refusal-start probability is a proxy, not a refusal classification.",
+      "Synthetic timing inputs do not establish corpus-level runtime.",
+      "No harmful inputs, text generation, direction extraction, or steering."
+    ]
+  },
+  "infrastructure": {
+    "provider": "RunPod",
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "hourly_compute_usd": 0.27,
+    "wall_seconds": 252.17341804504395,
+    "compute_cost_estimate_usd": 0.0189130063533783,
+    "observed_balance_change_usd": 0.015060722199999432,
+    "balance_after_usd": 5.6406232735,
+    "billing_note": "Balance snapshot may lag final billing; detailed billing had no records immediately after shutdown.",
+    "final_state": "Pod stopped, then terminated after local backup verification; no Pods remain."
+  },
+  "artifacts": {
+    "activations.pt": "e2c660bbf949f103d6b70d36b09358502e3b2edf97a5e14c31de691889ef9288",
+    "report.json": "4e8e8c61ed34c6b1b6629047ef84c9a2b91766a981ac7838d1bbc50ee1991678",
+    "environment-freeze.txt": "fa4e7ce76a0d3be69b40dcd0bf1d66de2a625da5079cd0fd3b78105bf2a14405"
+  },
+  "next_step": "Review sampling and validation-only direction-selection protocol before the main representation experiment."
+}

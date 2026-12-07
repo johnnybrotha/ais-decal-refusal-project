@@ -6,3 +6,11 @@ __pycache__/
 data/
 runs/
 reference/
+
+.secrets/
+
+.env.*
+
+!.env.example
+
+work/
