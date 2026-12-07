@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "local_tests_passed": 7,
+  "gpu_host_math_tests_passed": 4,
+  "subset_responses_verified": 1200,
+  "prior_control_anchor_responses_identical": 16,
+  "archive_checksum_verified": true,
+  "settings_hash_verified": true,
+  "normalized_vector_lengths_verified": true,
+  "orientations_preserved": true,
+  "max_precast_norm_absolute_error": 8.881784197001252e-15,
+  "max_bfloat16_relative_norm_deviation": 0.00011532567763650192,
+  "observed_empty_responses": 0,
+  "observed_token_limit_responses": 18,
+  "response_inspection_count": 35,
+  "private_archives_ignored_by_git": true,
+  "plot_data_checked_against_summary": true,
+  "figure_visually_inspected": true
+}
