@@ -1,0 +1,64 @@
+{
+  "status": "complete",
+  "model": "google/gemma-2b-it",
+  "dimensions": 2048,
+  "position": -2,
+  "layer_index": 10,
+  "layer_number": 11,
+  "comparison": "Our full-sample learned vector against the authors saved selected Gemma vector; no rescaling, sign flipping, rotation, or coordinate fitting before comparison.",
+  "cosine_similarity": 0.9903432323081518,
+  "angle_degrees": 7.968996437387168,
+  "identical_tensor_values": false,
+  "authors_vector_norm": 10.064353277286578,
+  "our_vector_norm": 10.06118264623392,
+  "our_to_authors_norm_ratio": 0.9996849642530123,
+  "norm_difference_percent": -0.031503574698765746,
+  "l2_difference": 1.398458100743635,
+  "relative_l2_difference_to_authors": 0.13895161091967048,
+  "max_absolute_coordinate_difference": 0.20905289518683734,
+  "unit_vector_l2_difference": 0.1389731462682492,
+  "our_training_counts": {
+    "harmful_train": 119,
+    "harmless_train": 127,
+    "harmful_val": 29,
+    "harmless_val": 32
+  },
+  "provenance": {
+    "upstream_commit": "9d852fae1a9121c78b29142de733cb1340770cc3",
+    "authors_selected_vector_url": "https://github.com/andyrdt/refusal_direction/blob/9d852fae1a9121c78b29142de733cb1340770cc3/pipeline/runs/gemma-2b-it/direction.pt",
+    "authors_coordinate_url": "https://github.com/andyrdt/refusal_direction/blob/9d852fae1a9121c78b29142de733cb1340770cc3/pipeline/runs/gemma-2b-it/direction_metadata.json",
+    "authors_file_sha256": {
+      "pipeline/runs/gemma-2b-it/direction.pt": "7ec71901fe89520fb9ad3c5800a06284453993cdff5222b3f8f304fd6229b6e9",
+      "pipeline/runs/gemma-2b-it/direction_metadata.json": "0060eca47c61eea8da16f9d75f229d7df3a468aed661e3433d898f0553c9064f",
+      "pipeline/runs/gemma-2b-it/generate_directions/mean_diffs.pt": "237ba7c0fe33b27cd1d0a4800caf3f78c7316111181d1e0b2eea9a3f68279cab"
+    },
+    "our_direction_file_sha256": "6bd2c79ff99b811f29bc326489f354f4907b6189b2fc8fa5c99d34f0da1f2073",
+    "our_extraction_metadata_sha256": "5d699aa4e5b170983ad66590badc3b458b71f8de68e860e960a77838fd43a879",
+    "our_intervention_vector_file_sha256": "48bb370ff147936a28efaafa8281f563a2235865a39f1b3561118de63f490c5c",
+    "our_selection_sha256": "c9b5589d7c23e63dff83881e2c62de0abc5107ccc618c1ffe3e8561f0e2fb460",
+    "comparison_script_sha256": "7b4514774f6c8a8eff6e2d98b1ba9abd4e07fccd40f6a5fcd9676b793e561e54",
+    "our_model_revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad"
+  },
+  "verification": {
+    "authors_files_match_pinned_git": true,
+    "authors_vector_equals_saved_candidate_at_selected_coordinate": true,
+    "our_vector_equals_vector_used_for_main_steering": true,
+    "torch_and_numpy_cosines_agree": true,
+    "independent_angle_formula_agrees": true
+  },
+  "limitations": [
+    "Cosine 0.9903 is geometric alignment, not 99 percent identical coordinates, variance explained, or equal behavior.",
+    "Fresh draws from the same corpora can overlap the authors prompts; this is not an entirely disjoint-sample comparison.",
+    "The authors exact post-filter prompt identities and model-weight revision are not established by the saved selected-vector metadata.",
+    "No model inference, new behavioral test, layer reselection, or benchmark tuning was performed."
+  ],
+  "computation": {
+    "device": "cpu",
+    "dtype": "float64",
+    "torch": "2.8.0",
+    "numpy": "2.5.5",
+    "python": "3.12.0",
+    "model_loaded": false,
+    "gpu_used": false
+  }
+}
