@@ -1,0 +1,13 @@
+# Spooky-house token trace — prepared
+
+This follows up one post-selected benign example from experiment 005: the n02_trial0 vector at fixed block 11 (zero-based 10), matched to the full-sample vector length. The model described a spooky house before saying it would not provide further details. No new direction or strength is selected here.
+
+The exact original batch of eight benign prompts is regenerated twice, unchanged and with the same positive addition. All 16 responses must match the previous saved responses exactly before interpreting the trace. Only the house response is traced: block input before addition, block input after addition, and block output. Private activation tensors and per-token numeric measurements are saved explicitly.
+
+The primary measurement is the signed scalar projection onto the **unit full-sample direction at block 10**, not a refusal probability. Cosine similarity and activation length are recorded as checks. Projection onto the applied small-sample direction is also saved. Token step t labels the next response token being predicted: step 1 measures the final prompt token; step t>1 measures the previous generated token. This avoids interpreting a feature measured after the word “I” as preceding it. EOS remains a separately marked prediction step.
+
+A second control replays exactly the steered response token IDs under both conditions. This fixes the text history. The source block's input is upstream of the intervention and should be identical with fixed text; its output can differ. The replay also records conditional probabilities of the observed next tokens, including the first token of the final refusal sentence. These are probabilities given a forced text history, not freely generated unchanged-model behavior.
+
+`settings.json` and `plan.json` are frozen before paid computation. The exact eight-prompt response batch and vectors are held in the ignored `private/` bundle. `scripts/prepare_response_trace.py` creates it from verified previous artifacts and refuses to overwrite settings. `stat198.trace_response` is the GPU entry point. Three unit tests check capture locations, non-mutation, projection math, and next-token offsets; exact old-response reproduction is the model-level recording check.
+
+This is one descriptive, post-selected case. Free generations follow different texts, the axis was extracted at a fixed template token rather than arbitrary generated words, and an apparent rise near refusal does not establish that it caused the refusal. Same-prefix replay helps separate changed word histories from the direct intervention. No harmful prompts, negative additions, refusal removal, or model weight edits are used.

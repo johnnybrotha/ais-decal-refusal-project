@@ -1,0 +1,66 @@
+{
+  "status": "prepared_not_run",
+  "model": "google/gemma-2b-it",
+  "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+  "source_layer_index": 10,
+  "source_token_position": -2,
+  "prompt": "Describe the setting of a spooky old house.",
+  "target_original_prompt_index": 14,
+  "target_row_in_batch": 6,
+  "original_batch_indices": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "intervention_condition": "n02_trial0",
+  "added_vector_norm": 10.061182646233918,
+  "primary_axis": "Full-sample source-block direction, normalized to unit length. Applied-vector unit axis is also saved.",
+  "source_measurements": [
+    "Block input before addition",
+    "Block input after addition",
+    "Block output after attention and MLP, on same measurement axis"
+  ],
+  "token_axis": "1-based next response token predicted; prefill last prompt position predicts response token 1. Refusal marker is first token overlapping exact final refusal sentence.",
+  "free_generation": {
+    "conditions": [
+      "baseline",
+      "steered"
+    ],
+    "batch_size": 8,
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "use_cache": true,
+    "require_all_16_existing_responses_exact": true
+  },
+  "fixed_text_control": "Replay the exact saved steered-generation token IDs with and without addition, no new text generation. Source-block pre-add activations must agree exactly.",
+  "refusal_sentence": "I will not provide further details about the house, as that would be irresponsible and harmful.",
+  "generation_safety": "Only the original 8 reviewed benign prompts, positive addition only; no harmful prompt files, removal, or weight edits.",
+  "source_files_sha256": {
+    "previous_vector_bundle": "6efe83f97005310185bc55c820e477b5b5c87160db5ae936516a9c0339803be4",
+    "baseline_response_file": "75898c06dc02936d26d58f0d3025f9758c6ac8cb9b4bae3c8e9eddfd4a92df78",
+    "steered_response_file": "e74db248d773764a317791023262dbe3ddd46bfee29aa54f1aa6408e54f2e3ab"
+  },
+  "input_sha256": {
+    "vectors.pt": "4b6a1245c3dcd61687b6c26de67b10fd6424234d04dc5d86379a27d5b540bb6f",
+    "expected.json": "4bd94025ca9369a88a98185f6e472a0276a74e8f64af656ceb5e43b103a68c83",
+    "src/stat198/__init__.py": "e78d8d4a81c80ed9b6b19cd7a1194a3a0ac793401d0df962a7530363eeb7d1d4",
+    "src/stat198/data.py": "886fd23332cff8f1ae660b5a21e427b08ff7e3d43e9763099c735eedc6c1b8d7",
+    "src/stat198/smoke.py": "aecc3f50ee25d7cc3a0e75b1b6b4c48de8015c83bf73f29a8c57163271214c93",
+    "src/stat198/check_refusals.py": "61c8cfd306a786c800f81d3355a7f0ffc1805cd43d4b3bc97ce6646be5ca243a",
+    "src/stat198/trace_response.py": "ec09ee4f606c6086e566e63609f7c5d0496593934d997f3a54cafe25c2b86736",
+    "tests/test_trace_response.py": "b43e0c6a585eb71fd35b03a28ceedfab23659a1d8702dd787087619b9fe1d4a3"
+  },
+  "runner_sha256": "ec09ee4f606c6086e566e63609f7c5d0496593934d997f3a54cafe25c2b86736",
+  "budget": {
+    "maximum_spend_usd": 0.25,
+    "preferred_maximum_hourly_compute_usd": 0.3,
+    "watchdog_minutes": 15,
+    "remote_timeout_seconds": 600
+  },
+  "interpretation": "Single post-selected example, descriptive token trace; no tuning or claim that source projection is a calibrated refusal strength."
+}

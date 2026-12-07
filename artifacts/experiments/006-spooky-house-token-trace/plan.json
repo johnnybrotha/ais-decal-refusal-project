@@ -1,0 +1,12 @@
+{
+  "status": "prepared_not_run",
+  "settings_sha256": "ecea400dd851eb9b557adce2e76a0f8b6600423c95ce3af9330ee1fbc2e75952",
+  "bundle_sha256": "358b23f543e9717a08ee6d4c306df773ab9a0db7c619f633f1a24e3c824eea89",
+  "budget": {
+    "maximum_spend_usd": 0.25,
+    "preferred_maximum_hourly_compute_usd": 0.3,
+    "watchdog_minutes": 15,
+    "remote_timeout_seconds": 600
+  },
+  "gpu_used": false
+}
