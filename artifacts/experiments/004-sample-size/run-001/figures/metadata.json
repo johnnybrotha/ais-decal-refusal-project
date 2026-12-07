@@ -1,0 +1,5 @@
+{
+  "source_summary_sha256": "d8a8a88d32f28d6e8a016a5ef66c8df9a4202cbb80b7e03e4271852fe979e86b",
+  "plot_script_sha256": "8fc95587334ad99fae7ce108e9ca70bfb5bc8f6273eb82eeaf51696627991fe6",
+  "band_definition": "10th\u201390th percentiles across random subsets; not population confidence intervals"
+}

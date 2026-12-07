@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "stage": "local_sample_size_direction_stability",
+  "position": -2,
+  "layer_index": 10,
+  "sizes": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "repeats": 200,
+  "seed": 198,
+  "random_generator": "NumPy default_rng / PCG64",
+  "means_dtype": "float64",
+  "verification": {
+    "cache_file_sha256": {
+      "harmful_train.pt": "b0e3426adbd2a7fe38f33b47555dfeb52831d1180068fe78b9d2f78607105d6a",
+      "harmless_train.pt": "a27d2e117653e21f97aa5dc9b0899abe30b0298adda3a2ab691905a3bd3d8507",
+      "directions.pt": "6bd2c79ff99b811f29bc326489f354f4907b6189b2fc8fa5c99d34f0da1f2073"
+    },
+    "archive_sha256": "0f7aa4a9db3ce11f11c13119d579f991de963a8223682bf75c3ad81dfa64053b",
+    "extraction_metadata_sha256": "5d699aa4e5b170983ad66590badc3b458b71f8de68e860e960a77838fd43a879",
+    "decision_file_sha256": "5b280e5e806b8272216f77b8786c9f7781eb510f74bdddbed81e13c660b8eda4",
+    "max_absolute_difference_from_stored_direction": 0.0,
+    "full_direction_norm": 10.06118264623392,
+    "harmful_count": 119,
+    "harmless_count": 127,
+    "dimensions": 2048
+  },
+  "elapsed_seconds": 10.526547375004156,
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.12.0",
+  "source_sha256": "e8e1bddca7812128e8eddf0f2a793400e715bbd20fc22b5840eb21db5c22ab36",
+  "model_loaded": false,
+  "gpu_used": false,
+  "cloud_api_calls": false,
+  "validation_activations_read": false,
+  "heldout_data_read": false,
+  "text_generated": false,
+  "intervals": "10th-90th percentiles across random subsets of the fixed saved pool; not population confidence intervals.",
+  "subset_design": "Within a trial, independently permute harmful and harmless pools; use first N of each. Sizes are nested within trials; permutations differ between trials. Disjoint comparator uses next N of each when 2N fits.",
+  "limitations": [
+    "Full-reference comparisons share examples with the reference, especially at larger N.",
+    "Disjoint comparisons avoid shared examples within each pair but still reuse the same finite cached pool across trials.",
+    "N=64 cannot form two disjoint groups from 119 harmful examples; no disjoint value is reported.",
+    "The full-sample arrow is a reference estimate, not ground truth.",
+    "Arrow similarity and length do not establish that smaller samples induce the same refusal behavior.",
+    "No layer re-selection, topic matching, new prompts, model inference, or benchmark tuning is performed."
+  ]
+}

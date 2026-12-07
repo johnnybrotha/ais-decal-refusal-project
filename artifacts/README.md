@@ -11,6 +11,8 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/003-benign-steering/`: completed benign-only candidate selection and held-out positive-addition evaluation; figures, phrase counts, and limitations are under `run-001/`, and full response archives are local under `private/run-001/`.
 
-The controlled benign reproduction is complete through held-out benign steering evaluation. Harmful-response generation, refusal-removal experiments, and the deferred extensions have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
+- `experiments/004-sample-size/`: completed local direction-stability extension using cached training activations, with trial measurements and figures in `run-001/`. No GPU or new model responses were used.
+
+The controlled benign reproduction is complete through held-out benign steering evaluation, followed by the local sample-size extension. Harmful-response generation, refusal-removal experiments, and the topic-dependence extension have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 
 Credential files remain outside artifacts in the ignored `.env` and `.secrets/` locations. Author reference data and code live in the ignored `reference/` directory at a pinned upstream revision.

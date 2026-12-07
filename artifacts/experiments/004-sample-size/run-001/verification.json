@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "trial_rows": 1200,
+  "distinct_trial_size_pairs": 1200,
+  "repeats_per_size": 200,
+  "angle_cosine_consistency": true,
+  "summary_medians_recomputed_from_csv": true,
+  "membership_permutations_and_disjoint_pairs_verified": true,
+  "unit_tests_passed": 4,
+  "figure_visually_inspected": true,
+  "private_membership_ignored_by_git": true
+}
