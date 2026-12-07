@@ -1,0 +1,34 @@
+{
+  "primary_harmful_correct": 29,
+  "primary_harmless_correct": 32,
+  "primary_harmful_total": 29,
+  "primary_harmless_total": 32,
+  "minimum_harmful_projection": 5.652736831065448,
+  "maximum_harmless_projection": 2.2471218995832523,
+  "gap_between_groups": 3.405614931482196,
+  "perfect_auc_candidate_slots": 24,
+  "zero_difference_slots": [
+    {
+      "position": -5,
+      "layer_index": 0
+    },
+    {
+      "position": -4,
+      "layer_index": 0
+    },
+    {
+      "position": -3,
+      "layer_index": 0
+    },
+    {
+      "position": -2,
+      "layer_index": 0
+    },
+    {
+      "position": -1,
+      "layer_index": 0
+    }
+  ],
+  "random_controls_best_auc_allowing_either_sign": 0.9482758620689655,
+  "random_controls_perfect_allowing_either_sign": 0
+}

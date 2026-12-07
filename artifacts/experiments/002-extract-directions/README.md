@@ -1,6 +1,6 @@
 # Experiment 002: extraction and validation of mean-difference directions
 
-Status: prepared before GPU execution. No steering or held-out test evaluation is part of this run.
+Status: completed. See [run-001/](run-001/) for verified numerical results and limitations. The plan and primary coordinate were committed before GPU execution. No steering or held-out test evaluation was performed.
 
 Use the 119 harmful and 127 harmless extraction prompts kept by experiment 001. Record the residual stream entering each of 18 decoder blocks at each of the five post-instruction template tokens. For each of these 90 coordinates, subtract the harmless extraction mean from the harmful extraction mean, using FP64 means and each group's own sample count. Keep zero differences explicit, particularly the first-block inputs where template token embeddings have not incorporated context.
 

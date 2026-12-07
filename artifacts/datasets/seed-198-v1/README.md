@@ -1,6 +1,6 @@
 # Dataset selection: seed 198, version 1
 
-Status: prepared, audited, and frozen **before model-based filtering**. No prompt in these splits has been run through Gemma as part of the main experiment.
+Status: prepared, audited, and frozen **before model-based filtering**. These original split files remain unchanged. Experiment 001 scored extraction/validation prompts and recorded separate keep/remove decisions; experiment 002 recorded activations for those kept prompts. Held-out prompt files have not been evaluated.
 
 | Split | Harmful | Harmless |
 | --- | ---: | ---: |

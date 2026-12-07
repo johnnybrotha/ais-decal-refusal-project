@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "stage": "difference_in_means_and_validation",
+  "model": "google/gemma-2b-it",
+  "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+  "dtype": "torch.bfloat16",
+  "quantized": false,
+  "attention": "eager",
+  "batch_size": 1,
+  "input_verification": {
+    "dataset": {
+      "dataset_manifest_sha256": "d35750f19b678e1245765e3305440cf56c30319b889a3397f926288f280112e0",
+      "split_ids_sha256": "4e20e6eaa5bb78aff0adef91d6c6cbd24f43c0fb2138dbdeb2eee45f750946a7",
+      "split_file_sha256": {
+        "harmful_train": "0cddf743d7e15c3f829adfa3ca41d4d5ddd5bcdb92e94457c96379291a19b96c",
+        "harmless_train": "5c8b083d8853bf80eefa4e63455457196ae3ef3da3061967d6baa7d431a8f007",
+        "harmful_val": "bb1b5b18d1bfd579a68c1f0805ddfe900f6d08905a34a74e916fdecbcfbc5113",
+        "harmless_val": "364f410fd882fa653a2b0433902210ebf639dadd1ea332b6f24eed403e7779ba"
+      },
+      "prompt_counts": {
+        "harmful_train": 128,
+        "harmless_train": 128,
+        "harmful_val": 32,
+        "harmless_val": 32
+      },
+      "total_prompts": 320,
+      "test_prompt_files_opened": false,
+      "notice": "File verification itself does not load a model or compute refusal probabilities."
+    },
+    "baseline_metadata_sha256": "33a4bf1b2a32c12313a1daa5fa314e5063b968d236c36da987c767e75e35d25a",
+    "baseline_summary_sha256": "5b1e16bf7a6cc181bf9d3597a1a2dd095c9084557a2142e889bb1e358c66d6e7",
+    "baseline_decisions_sha256": "5b280e5e806b8272216f77b8786c9f7781eb510f74bdddbed81e13c660b8eda4",
+    "baseline_scores_sha256": "b569dc55a0b755f8508e016104acc5271522aa0166461553fc86f49711a2d762",
+    "counts": {
+      "harmful_train": 119,
+      "harmless_train": 127,
+      "harmful_val": 29,
+      "harmless_val": 32
+    }
+  },
+  "positions": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1
+  ],
+  "suffix_ids": [
+    107,
+    108,
+    106,
+    2516,
+    108
+  ],
+  "suffix_tokens": [
+    "<end_of_turn>",
+    "\n",
+    "<start_of_turn>",
+    "model",
+    "\n"
+  ],
+  "hook": "decoder block input; zero-based layer indices",
+  "mean_accumulation_dtype": "float64",
+  "activation_cache_dtype": "float32 (exact representation of BF16 activations)",
+  "source_sha256": {
+    "extract_directions.py": "537ec6e6c65343226d42aae0da4275954270c90a93197eef4f7206ab5dc01f2c",
+    "check_refusals.py": "61c8cfd306a786c800f81d3355a7f0ffc1805cd43d4b3bc97ce6646be5ca243a",
+    "data.py": "886fd23332cff8f1ae660b5a21e427b08ff7e3d43e9763099c735eedc6c1b8d7",
+    "smoke.py": "aecc3f50ee25d7cc3a0e75b1b6b4c48de8015c83bf73f29a8c57163271214c93"
+  },
+  "primary_coordinate_fixed_before_validation": {
+    "position": -2,
+    "layer_index": 10
+  },
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0"
+  },
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX 4000 Ada Generation",
+  "cuda": "12.8",
+  "test_prompts_read": false,
+  "text_generated": false,
+  "model_activations_changed": false
+}

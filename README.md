@@ -1,7 +1,7 @@
 # STAT 198: controlled refusal representation replication
 
 Local development scaffold for Jonathan's replication of Arditi et al. (2024).
-**Status: benign GPU setup check passed. Fresh dataset splits are prepared and audited. The unchanged-model refusal check is complete; no direction extraction or steering has been run.**
+**Status: benign GPU setup check passed. Fresh dataset splits are prepared and audited. The unchanged-model refusal check and candidate direction extraction/validation are complete; no steering or final held-out evaluation has been run.**
 
 This repository contains AI-assisted code and engineering notes. Jonathan makes the experimental decisions and writes his own assignment and presentation.
 
@@ -45,6 +45,7 @@ A fresh random draw can overlap the authors' extraction/validation samples. In p
 
 ## What is implemented
 
+- `stat198.extract_directions`: completed; record unchanged-model activations, compute separate harmful/harmless means, and measure validation separation at a coordinate fixed from the authors' code.
 - `stat198.check_refusals`: completed on the GPU; check unchanged Gemma's refusal-start probability on extraction/validation prompts, save pass/remove decisions, and leave held-out prompts untouched.
 - `stat198.smoke`: verified benign GPU check, hook identity and hidden-state agreement checks, artifact round-trip, and synthetic forward-pass timings.
 - `stat198.data`: deterministic preparation, normalized exact deduplication, benchmark reservation, provenance manifest, refusal to overwrite an existing output directory.
@@ -54,7 +55,7 @@ The paper's Figure 10 prose contains a token-ID inconsistency; Table 4 and the a
 
 ## Not implemented or run
 
-Fresh dataset preparation is complete; manifests, hashed split membership, and the overlap audit are saved under `artifacts/datasets/seed-198-v1/`. Raw prompt files are local-only in its ignored `private/` subfolder. The unchanged-Gemma refusal check is complete; see `artifacts/experiments/001-check-refusal-tendency/run-001/`. It kept 119 harmful and 127 harmless extraction prompts, plus 29 harmful and 32 harmless validation prompts, with no replacements. Main direction extraction, validation selection, held-out analysis, and benign positive steering remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
+Fresh dataset preparation is complete; manifests, hashed split membership, and the overlap audit are saved under `artifacts/datasets/seed-198-v1/`. Raw prompt files are local-only in its ignored `private/` subfolder. The unchanged-Gemma refusal check is complete; see `artifacts/experiments/001-check-refusal-tendency/run-001/`. It kept 119 harmful and 127 harmless extraction prompts, plus 29 harmful and 32 harmless validation prompts, with no replacements. Candidate directions and representation separation are saved under `artifacts/experiments/002-extract-directions/run-001/`. The authors' published coordinate was fixed before validation, rather than selected by searching our results. Causal benign steering and final held-out evaluation remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
 
 The paper selects candidates using ablation as well as induction and KL constraints. Proposed controlled alternative: validation representation separation followed by benign positive addition with baseline and norm-matched random controls. This is a **methodological departure**, not an exact reproduction of the paper's candidate selection or jailbreak results. We have not finalized or implemented that alternative.
 

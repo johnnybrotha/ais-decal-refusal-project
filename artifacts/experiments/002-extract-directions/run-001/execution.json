@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "prepared_plan_sha256": "7456b4365847e033eee40b2902f30bd2deca890096674b2fcac1c7e5993aa3ff",
+  "source_commit_before_run": "ec608ca",
+  "gpu": "NVIDIA RTX 4000 Ada Generation",
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "hourly_compute_usd": 0.28,
+  "wall_seconds": 525.3952281475067,
+  "estimated_compute_cost_usd": 0.04086407330036164,
+  "observed_balance_decrease_usd": 0.024949055499999595,
+  "balance_after_snapshot_usd": 5.5918955828,
+  "billing_note": "Compute estimate includes startup/setup and collection time; account billing snapshots can lag final charges.",
+  "infrastructure_state": "Pod stopped and removed after local archive verification; no Pods remain.",
+  "archive_sha256": "0f7aa4a9db3ce11f11c13119d579f991de963a8223682bf75c3ad81dfa64053b",
+  "archive_bytes": 110438017,
+  "public_output_sha256": {
+    "summary.json": "7baf8498a46ef30f1580adbdd53ad9a76301973ab36f700f81a9d43e27c7cf5e",
+    "analysis-checks.json": "ea0b31918e59ab478f9cba29ae1d75fbd49b1a77eed3f557e9bef8bec61fe80b",
+    "validation-projections.json": "6f56a09ab3b420f9786419032750412b316ce8158d81073e35f1130a5a115ab6",
+    "metadata.json": "5d699aa4e5b170983ad66590badc3b458b71f8de68e860e960a77838fd43a879",
+    "candidate-metrics.csv": "0acd215826fea6aacc6f215f875214f3930d526bc2c85987f6dc93bb80c4335f"
+  },
+  "operational_notes": [
+    "Initial package installation on the shared /workspace volume was too slow and timed out. It was stopped, then succeeded using a temporary environment on local /tmp disk. Analysis outputs stayed on /workspace until verified download.",
+    "GPU type changed from A5000 (baseline refusal check) to RTX 4000 Ada. All 307 previously kept examples still passed their original thresholds; maximum absolute change in log-odds was 0.34035682678222656. Removed examples were not re-scored and the frozen keep/remove mask was not changed.",
+    "One no-op recording check for each of the four splits confirmed identical next-token logits with and without recording hooks. A small CPU Torch test on the Pod verified unequal-size means, zero vectors, and validation calculations before model loading."
+  ],
+  "interpretation_notes": [
+    "The primary coordinate was fixed from the authors code before validation; no winner was selected from our grid.",
+    "ROC AUC 1.0 and 61/61 midpoint-threshold classifications apply only to these 29 harmful and 32 harmless refusal-filtered validation prompts.",
+    "Random directions have arbitrary signs, so their median signed AUC near 0.5 is not by itself evidence of specificity. None of the 64 achieved perfect separation even allowing either sign; the best either-sign AUC was approximately 0.9483.",
+    "No causal intervention, unfiltered held-out evaluation, or topic-matched analysis has been performed."
+  ]
+}

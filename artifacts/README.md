@@ -7,6 +7,8 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/001-check-refusal-tendency/`: completed unchanged-Gemma refusal check, with verified counts and kept/removed IDs in `run-001/`; full row scores and logs are stored locally under `private/run-001/`.
 
-The refusal check is complete. No candidate direction extraction or steering has been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
+- `experiments/002-extract-directions/`: completed direction extraction and validation analysis; public numeric summaries in `run-001/`, with full activation caches and direction vectors locally under `private/run-001/`.
+
+Refusal checks and representation separation analysis are complete. No causal steering or final held-out evaluation has been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 
 Credential files remain outside artifacts in the ignored `.env` and `.secrets/` locations. Author reference data and code live in the ignored `reference/` directory at a pinned upstream revision.

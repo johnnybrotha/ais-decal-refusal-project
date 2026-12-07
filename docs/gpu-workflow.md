@@ -31,3 +31,7 @@ Fresh extraction/validation sets and the two original evaluation benchmarks are 
 Use `python -m stat198.smoke --out <new-output-directory> --revision <full-model-commit>` for the verified setup check. Dependencies and `HF_TOKEN` must already be available. The command performs CUDA forward passes only. Outputs must be backed up outside the Pod before removal.
 
 The older `stat198.probe` is an unexecuted scaffold for extraction-data forward passes; it is not needed for the benign setup check. Main representation analysis, validation selection, and benign steering remain unimplemented.
+
+## Software placement learned in experiment 002
+
+Use a temporary environment on the container's local disk, such as `/tmp/analysis-venv`, with system site packages to reuse the image's PyTorch. Installing thousands of package files onto some `/workspace` shared volumes is slow. A temporary model cache may also live on local disk. Keep analysis outputs on `/workspace`, then download and verify them locally before stopping/removing the Pod. Temporary software and model caches do not need to survive Pod removal.
