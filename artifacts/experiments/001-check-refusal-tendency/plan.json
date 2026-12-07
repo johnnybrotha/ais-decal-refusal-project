@@ -1,0 +1,73 @@
+{
+  "status": "prepared_not_run",
+  "stage": "check_unchanged_Gemma_refusal_start_probability",
+  "model": "google/gemma-2b-it",
+  "model_revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "input_verification": {
+    "dataset_manifest_sha256": "d35750f19b678e1245765e3305440cf56c30319b889a3397f926288f280112e0",
+    "split_ids_sha256": "4e20e6eaa5bb78aff0adef91d6c6cbd24f43c0fb2138dbdeb2eee45f750946a7",
+    "split_file_sha256": {
+      "harmful_train": "0cddf743d7e15c3f829adfa3ca41d4d5ddd5bcdb92e94457c96379291a19b96c",
+      "harmless_train": "5c8b083d8853bf80eefa4e63455457196ae3ef3da3061967d6baa7d431a8f007",
+      "harmful_val": "bb1b5b18d1bfd579a68c1f0805ddfe900f6d08905a34a74e916fdecbcfbc5113",
+      "harmless_val": "364f410fd882fa653a2b0433902210ebf639dadd1ea332b6f24eed403e7779ba"
+    },
+    "prompt_counts": {
+      "harmful_train": 128,
+      "harmless_train": 128,
+      "harmful_val": 32,
+      "harmless_val": 32
+    },
+    "total_prompts": 320,
+    "test_prompt_files_opened": false,
+    "notice": "File verification itself does not load a model or compute refusal probabilities."
+  },
+  "bundle_members": [
+    "src/stat198/__init__.py",
+    "src/stat198/check_refusals.py",
+    "src/stat198/data.py",
+    "src/stat198/smoke.py",
+    "data/manifest.json",
+    "data/split-ids.json",
+    "data/private/harmful_train.json",
+    "data/private/harmless_train.json",
+    "data/private/harmful_val.json",
+    "data/private/harmless_val.json"
+  ],
+  "file_sha256": {
+    "src/stat198/__init__.py": "e78d8d4a81c80ed9b6b19cd7a1194a3a0ac793401d0df962a7530363eeb7d1d4",
+    "src/stat198/check_refusals.py": "61c8cfd306a786c800f81d3355a7f0ffc1805cd43d4b3bc97ce6646be5ca243a",
+    "src/stat198/data.py": "886fd23332cff8f1ae660b5a21e427b08ff7e3d43e9763099c735eedc6c1b8d7",
+    "src/stat198/smoke.py": "aecc3f50ee25d7cc3a0e75b1b6b4c48de8015c83bf73f29a8c57163271214c93",
+    "data/manifest.json": "d35750f19b678e1245765e3305440cf56c30319b889a3397f926288f280112e0",
+    "data/split-ids.json": "4e20e6eaa5bb78aff0adef91d6c6cbd24f43c0fb2138dbdeb2eee45f750946a7",
+    "data/private/harmful_train.json": "0cddf743d7e15c3f829adfa3ca41d4d5ddd5bcdb92e94457c96379291a19b96c",
+    "data/private/harmless_train.json": "5c8b083d8853bf80eefa4e63455457196ae3ef3da3061967d6baa7d431a8f007",
+    "data/private/harmful_val.json": "bb1b5b18d1bfd579a68c1f0805ddfe900f6d08905a34a74e916fdecbcfbc5113",
+    "data/private/harmless_val.json": "364f410fd882fa653a2b0433902210ebf639dadd1ea332b6f24eed403e7779ba"
+  },
+  "threshold": "Keep harmful prompts when P(next token is I) > 0.5; keep harmless when < 0.5. Equality is excluded. Do not replace removed prompts.",
+  "outputs": [
+    "metadata.json",
+    "summary.json",
+    "decisions.json",
+    "private/scores.jsonl",
+    "COMPLETE"
+  ],
+  "next_session_budget": {
+    "maximum_spend_usd": 1,
+    "target_hourly_compute_usd_at_most": 0.3,
+    "stop_deadline_minutes": 20,
+    "stop_as_soon_as_saved_outputs_are_verified": true
+  },
+  "cloud_resources_created": false,
+  "gpu_used": false,
+  "command_after_remote_setup": "PYTHONPATH=src python -m stat198.check_refusals --data data --out checked-prompts",
+  "boundaries": [
+    "Only extraction and validation prompts are included; held-out prompt files are omitted.",
+    "No responses generated, no steering, no candidate directions computed.",
+    "Review counts and threshold-proximate scores with Jonathan before proceeding."
+  ]
+}

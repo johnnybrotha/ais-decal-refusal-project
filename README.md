@@ -45,6 +45,7 @@ A fresh random draw can overlap the authors' extraction/validation samples. In p
 
 ## What is implemented
 
+- `stat198.check_refusals`: prepared, not yet run; check unchanged Gemma's refusal-start probability on extraction/validation prompts, save pass/remove decisions, and leave held-out prompts untouched.
 - `stat198.smoke`: verified benign GPU check, hook identity and hidden-state agreement checks, artifact round-trip, and synthetic forward-pass timings.
 - `stat198.data`: deterministic preparation, normalized exact deduplication, benchmark reservation, provenance manifest, refusal to overwrite an existing output directory.
 - `stat198.probe`: Gemma 1 2B IT forward-only CUDA preflight; unquantized BF16 on supported GPUs, otherwise FP16; decoder-block input hooks at every post-instruction token position; FP32 cached activations; refusal token 235285; per-prompt checkpoints.
@@ -53,7 +54,7 @@ The paper's Figure 10 prose contains a token-ID inconsistency; Table 4 and the a
 
 ## Not implemented or run
 
-Fresh dataset preparation is complete; manifests, hashed split membership, and the overlap audit are saved under `artifacts/datasets/seed-198-v1/`. Raw prompt files are local-only in its ignored `private/` subfolder. Main direction extraction, validation selection, model-based filtering, held-out analysis, and benign positive steering remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
+Fresh dataset preparation is complete; manifests, hashed split membership, and the overlap audit are saved under `artifacts/datasets/seed-198-v1/`. Raw prompt files are local-only in its ignored `private/` subfolder. Code for checking unchanged Gemma's refusal-start probabilities is prepared but not run; see `artifacts/experiments/001-check-refusal-tendency/`. Main direction extraction, validation selection, held-out analysis, and benign positive steering remain for joint review. The preflight reads extraction rows only; test sets remain untouched.
 
 The paper selects candidates using ablation as well as induction and KL constraints. Proposed controlled alternative: validation representation separation followed by benign positive addition with baseline and norm-matched random controls. This is a **methodological departure**, not an exact reproduction of the paper's candidate selection or jailbreak results. We have not finalized or implemented that alternative.
 
