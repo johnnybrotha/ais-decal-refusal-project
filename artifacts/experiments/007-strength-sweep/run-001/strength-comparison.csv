@@ -1,0 +1,6 @@
+strength,source,condition,substring_refusals,n,substring_refusal_rate,mean_new_tokens,reached_token_limit
+0.0,reused_endpoint,baseline,2,100,0.02,250.31,4
+0.25,new_strength,strength_025,5,100,0.05,252.93,6
+0.5,new_strength,strength_050,59,100,0.59,149.24,4
+0.75,new_strength,strength_075,96,100,0.96,38.15,0
+1.0,reused_endpoint,selected,100,100,1,32.71,0

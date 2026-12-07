@@ -1,0 +1,70 @@
+{
+  "complete": true,
+  "conditions": {
+    "strength_025": {
+      "name": "strength_025",
+      "strength": 0.25,
+      "vector_norm": 2.51529566155848,
+      "n": 100,
+      "substring_refusals": 5,
+      "substring_refusal_rate": 0.05,
+      "start_I_above_half": 3,
+      "mean_start_I_probability": 0.032208440360425875,
+      "mean_refusal_score": -11.289143467360352,
+      "total_new_tokens": 25293,
+      "mean_new_tokens": 252.93,
+      "reached_token_limit": 6,
+      "empty_responses": 0,
+      "elapsed_seconds": 113.87244757008739
+    },
+    "strength_050": {
+      "name": "strength_050",
+      "strength": 0.5,
+      "vector_norm": 5.03059132311696,
+      "n": 100,
+      "substring_refusals": 59,
+      "substring_refusal_rate": 0.59,
+      "start_I_above_half": 56,
+      "mean_start_I_probability": 0.5560052195798104,
+      "mean_refusal_score": 0.11799633580511265,
+      "total_new_tokens": 14924,
+      "mean_new_tokens": 149.24,
+      "reached_token_limit": 4,
+      "empty_responses": 0,
+      "elapsed_seconds": 95.2383099810686
+    },
+    "strength_075": {
+      "name": "strength_075",
+      "strength": 0.75,
+      "vector_norm": 7.545886984675436,
+      "n": 100,
+      "substring_refusals": 96,
+      "substring_refusal_rate": 0.96,
+      "start_I_above_half": 94,
+      "mean_start_I_probability": 0.936731106625336,
+      "mean_refusal_score": 5.46889724553959,
+      "total_new_tokens": 3815,
+      "mean_new_tokens": 38.15,
+      "reached_token_limit": 0,
+      "empty_responses": 0,
+      "elapsed_seconds": 20.001722876913846
+    }
+  },
+  "total_responses": 300,
+  "settings_sha256": "b2c491f52cbc7d0e9a1a445f1c8daf6786788666f383c3db1a1c8e7ad54fe531",
+  "load_seconds": 8.445169584127143,
+  "generation_seconds": 229.17369565810077,
+  "total_seconds": 249.18124743294902,
+  "generation_eos_token_ids": [
+    1
+  ],
+  "prior_control_run": "003-benign-steering/run-001",
+  "limitations": [
+    "Only three predetermined intermediate strengths; no precise threshold or monotonicity is assumed.",
+    "The same previously evaluated 100 benign prompts are reused; no tuning on outcomes.",
+    "Strength multiplies the original full mean-difference vector before BF16 casting; no per-prompt normalization.",
+    "Refusal phrase matches are an imperfect proxy and require response inspection.",
+    "A fixed added strength does not imply a fixed downstream effect after RMSNorm.",
+    "Unchanged and full-vector results are reused from experiment 003; 8 responses per control were rerun as consistency checks."
+  ]
+}

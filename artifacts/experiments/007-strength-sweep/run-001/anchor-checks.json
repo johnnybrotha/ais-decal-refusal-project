@@ -1,0 +1,13 @@
+{
+  "zero_addition_logits_identical": true,
+  "previous_run_response_checks": {
+    "baseline": {
+      "n": 8,
+      "identical_responses": 8
+    },
+    "selected": {
+      "n": 8,
+      "identical_responses": 8
+    }
+  }
+}

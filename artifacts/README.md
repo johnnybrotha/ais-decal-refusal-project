@@ -17,6 +17,8 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/006-spooky-house-token-trace/`: completed descriptive token trace of one selected benign example, reproducing 16 saved responses and recording a same-text replay control. Numeric traces and figures are in `run-001/`; exact activations and archives are local under `private/`. The stopped first attempt is documented separately under `attempts/attempt-001/`.
 
+- `experiments/007-strength-sweep/`: completed positive-addition strength comparison at 0, 0.25, 0.5, 0.75, and 1 using the fixed full-sample direction and 100 benign prompts. New responses at the three intermediate strengths and 16 endpoint consistency responses were generated; endpoints are reused from experiment 003. Counts, paired prompt outcomes, inspection notes, and the curve are under `run-001/`.
+
 The controlled benign reproduction is complete through held-out benign steering evaluation, followed by the local sample-size analysis and equal-length benign steering extension. Harmful-response generation, refusal-removal experiments, and the topic-dependence extension have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 
 Credential files remain outside artifacts in the ignored `.env` and `.secrets/` locations. Author reference data and code live in the ignored `reference/` directory at a pinned upstream revision.

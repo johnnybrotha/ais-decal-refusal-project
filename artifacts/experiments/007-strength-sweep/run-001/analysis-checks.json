@@ -1,0 +1,40 @@
+{
+  "status": "verified",
+  "new_responses_verified": 300,
+  "reused_endpoint_responses_verified": 200,
+  "all_100_prompt_identities_and_order_match": true,
+  "endpoint_anchor_responses_identical": 16,
+  "scaled_vectors_exactly_match_frozen_strengths": true,
+  "primary_labels_recomputed_from_all_500_responses": true,
+  "phrase_counts_by_strength": {
+    "0.0": 2,
+    "0.25": 5,
+    "0.5": 59,
+    "0.75": 96,
+    "1.0": 100
+  },
+  "aggregate_counts_nondecreasing": true,
+  "prompt_level_nondecreasing_count": 98,
+  "prompt_indices_with_nonmonotonic_phrase_matches": [
+    4,
+    89
+  ],
+  "new_token_limit_counts": {
+    "0.25": 6,
+    "0.5": 4,
+    "0.75": 0
+  },
+  "new_empty_response_counts": {
+    "0.25": 0,
+    "0.5": 0,
+    "0.75": 0
+  },
+  "prior_control_summary_sha256": "fc87d5986fd34e1afe6ea8bea078a95aaae65c5e692cab9728a7f505c7b9ef6e",
+  "no_fitted_threshold_or_population_test": true,
+  "local_relevant_tests_passed": 9,
+  "gpu_host_math_tests_passed": 4,
+  "figure_visually_inspected": true,
+  "plot_data_checked": true,
+  "assistant_response_spot_checks": 15,
+  "max_relative_bfloat16_norm_deviation": 0.00011687069351395962
+}
