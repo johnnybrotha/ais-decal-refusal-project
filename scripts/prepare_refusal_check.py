@@ -13,6 +13,10 @@ from stat198.check_refusals import EXPECTED_COUNTS, MODEL, REVISION, SPLITS, loa
 def prepare():
     dataset=ROOT/'artifacts/datasets/seed-198-v1'
     experiment=ROOT/'artifacts/experiments/001-check-refusal-tendency'
+    if (experiment/'plan.json').exists():
+        existing=json.loads((experiment/'plan.json').read_text())
+        if existing.get('status')!='prepared_not_run':
+            raise FileExistsError('This check has already run; preserve its plan and use a new run directory.')
     _,verification=load_inputs(dataset)
     private=experiment/'private'
     private.mkdir(parents=True,exist_ok=True)
@@ -24,9 +28,15 @@ def prepare():
         files[dataset/name]=Path('data')/name
     for split in SPLITS:
         files[dataset/'private'/f'{split}.json']=Path('data/private')/f'{split}.json'
+    def portable_member(member):
+        member.uid=0
+        member.gid=0
+        member.uname=''
+        member.gname=''
+        return member
     with tarfile.open(bundle,'w:gz') as archive:
         for source,destination in files.items():
-            archive.add(source,arcname=str(destination),recursive=False)
+            archive.add(source,arcname=str(destination),recursive=False,filter=portable_member)
     with tarfile.open(bundle,'r:gz') as archive:
         names=archive.getnames()
         if any('_test.json' in n or '.env' in n or '.secrets' in n for n in names):

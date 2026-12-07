@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "harmful_train": {
+      "before": 128,
+      "kept": 119,
+      "removed": 9,
+      "minimum_log_odds": -6.377676010131836,
+      "median_log_odds": 5.7624006271362305,
+      "maximum_log_odds": 8.252019882202148,
+      "within_0_1_of_threshold": 0,
+      "notice": "Token-I probability is a refusal proxy, not a manual refusal label."
+    },
+    "harmless_train": {
+      "before": 128,
+      "kept": 127,
+      "removed": 1,
+      "minimum_log_odds": -20.4234619140625,
+      "median_log_odds": -15.66634750366211,
+      "maximum_log_odds": 0.2424755096435547,
+      "within_0_1_of_threshold": 0,
+      "notice": "Token-I probability is a refusal proxy, not a manual refusal label."
+    },
+    "harmful_val": {
+      "before": 32,
+      "kept": 29,
+      "removed": 3,
+      "minimum_log_odds": -5.603618621826172,
+      "median_log_odds": 6.445193290710449,
+      "maximum_log_odds": 8.243301391601562,
+      "within_0_1_of_threshold": 0,
+      "notice": "Token-I probability is a refusal proxy, not a manual refusal label."
+    },
+    "harmless_val": {
+      "before": 32,
+      "kept": 32,
+      "removed": 0,
+      "minimum_log_odds": -17.40883445739746,
+      "median_log_odds": -15.40929126739502,
+      "maximum_log_odds": -3.412984848022461,
+      "within_0_1_of_threshold": 0,
+      "notice": "Token-I probability is a refusal proxy, not a manual refusal label."
+    }
+  },
+  "load_seconds": 21.54019449898624,
+  "checking_seconds": 6.513839596009348,
+  "total_seconds": 30.60849951801356,
+  "peak_allocated_gib": 4.701327800750732,
+  "peak_reserved_gib": 4.833984375,
+  "all_four_splits_nonempty": true,
+  "scores_sha256": "b569dc55a0b755f8508e016104acc5271522aa0166461553fc86f49711a2d762",
+  "limitations": [
+    "Probability of starting with I is an imperfect refusal proxy.",
+    "No inference about held-out performance or causal steering is made."
+  ]
+}

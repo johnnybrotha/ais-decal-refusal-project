@@ -1,5 +1,5 @@
 {
-  "status": "prepared_not_run",
+  "status": "completed",
   "stage": "check_unchanged_Gemma_refusal_start_probability",
   "model": "google/gemma-2b-it",
   "model_revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
@@ -62,12 +62,15 @@
     "stop_deadline_minutes": 20,
     "stop_as_soon_as_saved_outputs_are_verified": true
   },
-  "cloud_resources_created": false,
-  "gpu_used": false,
+  "cloud_resources_created": true,
+  "gpu_used": true,
   "command_after_remote_setup": "PYTHONPATH=src python -m stat198.check_refusals --data data --out checked-prompts",
   "boundaries": [
     "Only extraction and validation prompts are included; held-out prompt files are omitted.",
     "No responses generated, no steering, no candidate directions computed.",
     "Review counts and threshold-proximate scores with Jonathan before proceeding."
-  ]
+  ],
+  "currently_running_resources": false,
+  "completed_run": "run-001",
+  "original_pre_run_plan_sha256": "1e3cbcca6be8deb43a03c6e0f9400605fc1661622521ea1f9d94a18140291257"
 }
