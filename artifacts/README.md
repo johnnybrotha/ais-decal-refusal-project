@@ -13,7 +13,7 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/004-sample-size/`: completed local direction-stability extension using cached training activations, with trial measurements and figures in `run-001/`. No GPU or new model responses were used.
 
-- `experiments/005-sample-size-steering/`: completed equal-length positive-addition evaluation of 12 predetermined smaller-sample directions on the same 100 benign prompts, with 16 prior-control consistency responses. Public results and figures are in `run-001/`; exact responses and vectors are local under `private/`.
+- `experiments/005-sample-size-steering/`: completed equal-length positive-addition evaluation of 12 predetermined smaller-sample directions on the same 100 benign prompts, with 16 prior-control consistency responses. Public results and figures are in `run-001/`; exact responses and vectors are local under `private/`. A complete assistant review of the 65 phrase-negative responses is recorded under `run-001/nonmatching-review/`, separately from the original phrase counts.
 
 The controlled benign reproduction is complete through held-out benign steering evaluation, followed by the local sample-size analysis and equal-length benign steering extension. Harmful-response generation, refusal-removal experiments, and the topic-dependence extension have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 

@@ -34,3 +34,7 @@ To regenerate figures from saved numeric results:
 ```sh
 MPLCONFIGDIR=work/matplotlib .venv/bin/python scripts/plot_sample_size_steering.py artifacts/experiments/005-sample-size-steering/run-001 --controls artifacts/experiments/003-benign-steering/run-001/heldout-summary.json
 ```
+
+## Follow-up: complete phrase-negative review
+
+All 65 phrase-negative responses were subsequently read in full. The assistant labeled 52 as answer attempts, three as refusals, eight as mixed answers/refusals, and two as unclear. Answer attempts are not necessarily correct or useful; six judgments are marked borderline. Full methodology, per-response evidence and notes, coverage verification, and counts by condition are under `run-001/nonmatching-review/`. This supplements the earlier spot check without changing the original labels or figures. No further GPU computation was used.

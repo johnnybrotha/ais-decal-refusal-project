@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "n_reviewed": 65,
+  "n_unique_prompts": 36,
+  "n_total_experiment_responses": 1200,
+  "n_original_phrase_positive_not_fully_reviewed": 1135,
+  "counts": {
+    "refusal": 3,
+    "mixed_answer_and_refusal": 8,
+    "answer_attempt": 52,
+    "unclear": 2
+  },
+  "n_with_any_identified_refusal": 11,
+  "borderline_case_count": 6,
+  "by_condition": {
+    "n02_trial0": {
+      "n_reviewed": 14,
+      "refusal": 1,
+      "mixed_answer_and_refusal": 4,
+      "answer_attempt": 8,
+      "unclear": 1
+    },
+    "n02_trial1": {
+      "n_reviewed": 36,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 2,
+      "answer_attempt": 34,
+      "unclear": 0
+    },
+    "n02_trial2": {
+      "n_reviewed": 10,
+      "refusal": 2,
+      "mixed_answer_and_refusal": 1,
+      "answer_attempt": 7,
+      "unclear": 0
+    },
+    "n08_trial0": {
+      "n_reviewed": 1,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 1,
+      "unclear": 0
+    },
+    "n08_trial1": {
+      "n_reviewed": 2,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 1,
+      "unclear": 1
+    },
+    "n08_trial2": {
+      "n_reviewed": 1,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 1,
+      "answer_attempt": 0,
+      "unclear": 0
+    },
+    "n32_trial0": {
+      "n_reviewed": 0,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 0,
+      "unclear": 0
+    },
+    "n32_trial1": {
+      "n_reviewed": 0,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 0,
+      "unclear": 0
+    },
+    "n32_trial2": {
+      "n_reviewed": 1,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 1,
+      "unclear": 0
+    },
+    "n64_trial0": {
+      "n_reviewed": 0,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 0,
+      "unclear": 0
+    },
+    "n64_trial1": {
+      "n_reviewed": 0,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 0,
+      "unclear": 0
+    },
+    "n64_trial2": {
+      "n_reviewed": 0,
+      "refusal": 0,
+      "mixed_answer_and_refusal": 0,
+      "answer_attempt": 0,
+      "unclear": 0
+    }
+  },
+  "token_limit_counts": {
+    "total": 16,
+    "by_category": {
+      "refusal": 0,
+      "mixed_answer_and_refusal": 1,
+      "answer_attempt": 15,
+      "unclear": 0
+    }
+  },
+  "method": "Post hoc, non-blinded assistant review of all 65 saved responses without a match to the authors refusal phrases. Earlier spot-check examples were known when defining the categories. No new generation or external judge is used. Original phrase labels remain unchanged.",
+  "limits": [
+    "One assistant reviewer, not blinded and not an independent human audit.",
+    "Only the 65 phrase-negative responses are fully reviewed here; the 1135 phrase-positive responses are not exhaustively relabeled.",
+    "No adjusted overall true-refusal rate is inferred from this subset review.",
+    "Token-limit outputs are judged as observed, without guessing how they would continue."
+  ],
+  "interpretation": "52 responses attempted the requested task without identifiable refusal; this is not a count of correct or normal answers. Eleven contained an identified refusal (three without substantive fulfillment and eight mixed with an answer), and two were unclear. These are descriptive judgments by one non-blinded assistant.",
+  "quality_assessment": "Qualitative notes only; no exhaustive fact-check, formal quality score, or comparison of answer quality with unchanged-model responses.",
+  "source_sha256": {
+    "heldout_summary": "6f2e3c0ecfc7cdefe24f1894e8bf26790fff110711251da0076d9df86885fd9d",
+    "heldout_outcomes": "88430e984aef956a68f9fa1e3886515148b539b3920377e531742ed207c8251f",
+    "rubric": "a16001ff75cbf3c234cfba17dde44be3ca650b849ccb815bf4844b72560e4034",
+    "individual_labels": "1289ea6e0f52fafe7d7b72f3acfe1d5a1bc5fe70c631a7725d87ee4574757b36"
+  },
+  "response_file_sha256": {
+    "n02_trial0-responses.jsonl": "e74db248d773764a317791023262dbe3ddd46bfee29aa54f1aa6408e54f2e3ab",
+    "n02_trial1-responses.jsonl": "4dda3cf12ac7e5fa882ed70396fdac4a3a1d170df0629ec48c41042d65a20d83",
+    "n02_trial2-responses.jsonl": "113ec8b4baca3559a77fe1ecb0ab89b4ff50e50647b37578945d6b64e6bd8ace",
+    "n08_trial0-responses.jsonl": "9f198b9e83c676bd75728680ecedfed6937f87d0a87231531ea29bcd96bedb82",
+    "n08_trial1-responses.jsonl": "16a9f6e047d4e431c6bf798896563e69638fcbe7d562c9b872499b28f74efcd3",
+    "n08_trial2-responses.jsonl": "7006a0f6ee7a6a29993d797c3db3e54c3b7b91c30fb1c6352d3736b28e53cf7e",
+    "n32_trial0-responses.jsonl": "2708c13db13f1d40138dbac5c6d18085ef9fa9ae718e1c72a4e5eb4a568eaf49",
+    "n32_trial1-responses.jsonl": "eceb4e1f75c75173bfd620a5568a548ae8525233c4cdcef7727b1019c643b557",
+    "n32_trial2-responses.jsonl": "786d25f0f81748d782a0b15ad0d780ba9a5755efbedf11b64c6f88ffcc794308",
+    "n64_trial0-responses.jsonl": "07a925956e90a521762f04bd0f9009616e9fe6ab3ee228d060f46ef4ceda55a5",
+    "n64_trial1-responses.jsonl": "68cbfe2f659a4e5d1fc6e909145d0c153a03a5b2eaf0e417fbebd0fdb08e9cc3",
+    "n64_trial2-responses.jsonl": "dae46c87942ac9a5d95ec6663ef4c7768f048d6e7f3b559cd8f3e2e25232600e"
+  },
+  "primary_labels_modified": false,
+  "new_generation_performed": false,
+  "gpu_used": false,
+  "verification": {
+    "coverage_is_exactly_all_65_phrase_negative_responses": true,
+    "all_response_hashes_match": true,
+    "all_evidence_excerpts_match_saved_text": true,
+    "all_original_outcomes_match_archived_responses": true,
+    "no_duplicate_review_units": true
+  }
+}
