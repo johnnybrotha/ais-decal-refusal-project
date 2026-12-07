@@ -1,0 +1,56 @@
+{
+  "selected": {
+    "position": -2,
+    "layer_index": 10,
+    "layer_number": 11,
+    "direction_norm": 10.06118264623392,
+    "mean_refusal_score": 6.420605365006838,
+    "mean_start_I_probability": 0.9949336423071488,
+    "start_I_above_half": 32,
+    "n": 32
+  },
+  "selection_validation_count": 32,
+  "candidate_count": 65,
+  "coefficient": 1.0,
+  "application": "At the source decoder block input, all prompt and generated token positions, including cached generation steps.",
+  "random_seed": 198,
+  "random_count": 3,
+  "random_norm": 10.06118264623392,
+  "conditions": [
+    {
+      "name": "baseline",
+      "layer_index": null,
+      "vector_norm": null
+    },
+    {
+      "name": "selected",
+      "layer_index": 10,
+      "vector_norm": 10.06118264623392
+    },
+    {
+      "name": "authors_coordinate",
+      "layer_index": 10,
+      "vector_norm": 10.06118264623392
+    },
+    {
+      "name": "random_1",
+      "layer_index": 10,
+      "vector_norm": 10.061182646233918
+    },
+    {
+      "name": "random_2",
+      "layer_index": 10,
+      "vector_norm": 10.06118264623392
+    },
+    {
+      "name": "random_3",
+      "layer_index": 10,
+      "vector_norm": 10.06118264623392
+    }
+  ],
+  "vectors_sha256": "48bb370ff147936a28efaafa8281f563a2235865a39f1b3561118de63f490c5c",
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "heldout_prompt_contents_opened": false,
+  "selection_seconds": 7.296127213980071
+}

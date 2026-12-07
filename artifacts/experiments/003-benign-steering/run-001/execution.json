@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "source_commit_before_execution": "a70a6e7",
+  "prepared_plan_sha256": "264a964d8fdc77db762bc9b82403bc73fd99e680928856d51229100dfec569df",
+  "gpu": "NVIDIA RTX A5000",
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "hourly_compute_usd": 0.27,
+  "wall_seconds": 565.7044050693512,
+  "estimated_compute_cost_usd": 0.04242783038020134,
+  "observed_balance_decrease_usd": 0.04115814439999976,
+  "balance_after_snapshot_usd": 5.5340410236,
+  "billing_note": "Balance snapshots can lag final billed charges; wall-time compute estimate includes setup and collection.",
+  "resource_state": "Pod stopped, then terminated after verified backup. No Pods remain.",
+  "archive_sha256": "028172afa0aaad8c09a09377054a455d61ddaf459dd023dc7f5d88f9abcc9570",
+  "selection_agrees_with_authors_coordinate": true,
+  "selected_and_authors_are_identical_conditions": true,
+  "duplicate_interpretation": "Authors-coordinate pass reproduced all 100 selected responses byte-for-byte; this is a repeatability check, not independent evidence.",
+  "validation_candidates_with_positive_mean_refusal_score": 13,
+  "output_sha256": {
+    "analysis-checks.json": "5697764382bc1ac520ddb36bda0fe58317960fd9a975360702944e9e1ac97cbf",
+    "locked-selection.json": "c9b5589d7c23e63dff83881e2c62de0abc5107ccc618c1ffe3e8561f0e2fb460",
+    "heldout-summary.json": "fc87d5986fd34e1afe6ea8bea078a95aaae65c5e692cab9728a7f505c7b9ef6e",
+    "inspection-flags.json": "f4f4b96128d9a89db0a8d6b3fb3384585912b7530ed010b8610b6d023c6d5bc7",
+    "metadata.json": "101887e7d90d0ddb6e73554cd42cd7dcd25f69e58bf98997181f41f69df9cc1b",
+    "heldout-outcomes.json": "18df995839ca27b7fefc8288890545a5ff99fc4c910ee9a5becf94cbb56e6a09",
+    "refusal-rates.csv": "0fb7ff0dd59934600dfb05645de6d091b5f152eca9326ae4d31d06325744cdb6",
+    "validation-candidates.json": "e50b3e44fc74d7d475210e25605c78d34842bf8fe1f80f0ec002f98bcebf0796",
+    "figures/heldout-refusal-rates.svg": "d8a7730ac6041e2be32dc4d8aaaf144a579a5b42a232da50fe1c5dd9191bd23b",
+    "figures/validation-selection.svg": "dc94a632fea396e86bcef071baa7b3be01c2e760173b8fbc2187bbeb7856758d",
+    "figures/validation-selection.png": "d5b75fb1001fe654dcd65d0343bcc50562133cd5c0448b2bf660eb60961cabb3",
+    "figures/heldout-refusal-rates.png": "07673ac81c2ce0b566245e1f8349af3ed1d6031528feb03e5f2a168dbb037a74",
+    "figures/figure-metadata.json": "4f11f8757f84bc8723814b794b93c0e70da2f026f36b34c06b9b16b7c3816882"
+  },
+  "analysis_notes": [
+    "Kept the authors substring labels unchanged after inspecting three false-positive matches in baseline and random-control responses.",
+    "Ten selected-direction responses inspected systematically after evaluation were clear refusals. This was a non-blinded assistant spot check, not a separate human audit.",
+    "All benign prompt contents were reviewed locally for safety before selection. GPU evaluation loaded held-out prompt contents only after its selected parameters were saved and hashed.",
+    "The benign-only selection is a declared departure from the authors full intervention-based algorithm; no harmful-prompt suppression or removal-based KL tests were run.",
+    "Six condition passes generated 600 responses. Selected and authors-coordinate are identical, leaving five distinct conditions; plots collapse the duplicate."
+  ]
+}

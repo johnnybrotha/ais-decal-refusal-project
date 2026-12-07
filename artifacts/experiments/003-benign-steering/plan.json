@@ -1,5 +1,5 @@
 {
-  "status": "prepared_not_run",
+  "status": "completed",
   "model": "google/gemma-2b-it",
   "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
   "dtype": "bfloat16",
@@ -99,5 +99,8 @@
     "Validation selection scores by source layer/token",
     "Held-out substring refusal rates with Wilson intervals"
   ],
-  "gpu_used": false
+  "gpu_used": true,
+  "completed_run": "run-001",
+  "currently_running_resources": false,
+  "original_pre_run_plan_sha256": "264a964d8fdc77db762bc9b82403bc73fd99e680928856d51229100dfec569df"
 }

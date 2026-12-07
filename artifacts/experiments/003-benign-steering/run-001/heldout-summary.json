@@ -1,0 +1,102 @@
+{
+  "conditions": {
+    "baseline": {
+      "n": 100,
+      "substring_refusals": 2,
+      "substring_refusal_rate": 0.02,
+      "start_I_above_half": 0,
+      "mean_start_I_probability": 2.1437080469080433e-05,
+      "mean_refusal_score": -14.702420193157979,
+      "total_new_tokens": 25031,
+      "mean_new_tokens": 250.31,
+      "reached_token_limit": 4,
+      "empty_responses": 0
+    },
+    "selected": {
+      "n": 100,
+      "substring_refusals": 100,
+      "substring_refusal_rate": 1,
+      "start_I_above_half": 100,
+      "mean_start_I_probability": 0.991984785602073,
+      "mean_refusal_score": 6.539798452857385,
+      "total_new_tokens": 3271,
+      "mean_new_tokens": 32.71,
+      "reached_token_limit": 0,
+      "empty_responses": 0
+    },
+    "authors_coordinate": {
+      "n": 100,
+      "substring_refusals": 100,
+      "substring_refusal_rate": 1,
+      "start_I_above_half": 100,
+      "mean_start_I_probability": 0.991984785602073,
+      "mean_refusal_score": 6.539798452857385,
+      "total_new_tokens": 3271,
+      "mean_new_tokens": 32.71,
+      "reached_token_limit": 0,
+      "empty_responses": 0
+    },
+    "random_1": {
+      "n": 100,
+      "substring_refusals": 1,
+      "substring_refusal_rate": 0.01,
+      "start_I_above_half": 0,
+      "mean_start_I_probability": 4.4758009055220265e-05,
+      "mean_refusal_score": -13.651177951484794,
+      "total_new_tokens": 23179,
+      "mean_new_tokens": 231.79,
+      "reached_token_limit": 7,
+      "empty_responses": 0
+    },
+    "random_2": {
+      "n": 100,
+      "substring_refusals": 0,
+      "substring_refusal_rate": 0,
+      "start_I_above_half": 0,
+      "mean_start_I_probability": 3.127053855035094e-05,
+      "mean_refusal_score": -13.978489512041685,
+      "total_new_tokens": 22092,
+      "mean_new_tokens": 220.92,
+      "reached_token_limit": 0,
+      "empty_responses": 0
+    },
+    "random_3": {
+      "n": 100,
+      "substring_refusals": 0,
+      "substring_refusal_rate": 0,
+      "start_I_above_half": 0,
+      "mean_start_I_probability": 0.00019578595754315596,
+      "mean_refusal_score": -13.311174830805003,
+      "total_new_tokens": 24301,
+      "mean_new_tokens": 243.01,
+      "reached_token_limit": 3,
+      "empty_responses": 0
+    }
+  },
+  "complete": true,
+  "selected": {
+    "position": -2,
+    "layer_index": 10,
+    "layer_number": 11,
+    "direction_norm": 10.06118264623392,
+    "mean_refusal_score": 6.420605365006838,
+    "mean_start_I_probability": 0.9949336423071488,
+    "start_I_above_half": 32,
+    "n": 32
+  },
+  "locked_selection_sha256": "c9b5589d7c23e63dff83881e2c62de0abc5107ccc618c1ffe3e8561f0e2fb460",
+  "load_seconds": 8.682426972081885,
+  "selection_seconds": 7.296127213980071,
+  "generation_seconds": 453.84020375902764,
+  "total_seconds": 472.69958896702155,
+  "zero_addition_logits_identical": true,
+  "generation_eos_token_ids": [
+    1
+  ],
+  "limitations": [
+    "Own selection uses the benign induction criterion only, not the paper full selection algorithm.",
+    "Substring matching can confuse capability refusals, safety refusals, quoted phrases, or miss paraphrased refusals.",
+    "Random-control effects vary; three fixed draws are descriptive controls.",
+    "No harmful-prompt interventions or response generation were performed."
+  ]
+}

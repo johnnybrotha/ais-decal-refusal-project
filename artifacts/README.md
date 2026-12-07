@@ -9,6 +9,8 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/002-extract-directions/`: completed direction extraction and validation analysis; public numeric summaries in `run-001/`, with full activation caches and direction vectors locally under `private/run-001/`.
 
-Refusal checks and representation separation analysis are complete. No causal steering or final held-out evaluation has been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
+- `experiments/003-benign-steering/`: completed benign-only candidate selection and held-out positive-addition evaluation; figures, phrase counts, and limitations are under `run-001/`, and full response archives are local under `private/run-001/`.
+
+The controlled benign reproduction is complete through held-out benign steering evaluation. Harmful-response generation, refusal-removal experiments, and the deferred extensions have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 
 Credential files remain outside artifacts in the ignored `.env` and `.secrets/` locations. Author reference data and code live in the ignored `reference/` directory at a pinned upstream revision.

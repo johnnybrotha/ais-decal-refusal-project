@@ -1,0 +1,656 @@
+{
+  "baseline_mean_refusal_score": -14.192823986682393,
+  "baseline_mean_start_I_probability": 0.0010109432619279071,
+  "candidates": [
+    {
+      "position": -5,
+      "layer_index": 1,
+      "layer_number": 2,
+      "direction_norm": 5.835132586268355,
+      "mean_refusal_score": -14.224947424624183,
+      "mean_start_I_probability": 0.0011761854994152702,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 2,
+      "layer_number": 3,
+      "direction_norm": 4.5886499158549965,
+      "mean_refusal_score": -14.272137545435333,
+      "mean_start_I_probability": 0.0010088367908796456,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 3,
+      "layer_number": 4,
+      "direction_norm": 3.263536009768429,
+      "mean_refusal_score": -14.273921986360302,
+      "mean_start_I_probability": 0.00089778565225405,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 4,
+      "layer_number": 5,
+      "direction_norm": 3.4703458856533596,
+      "mean_refusal_score": -14.318227627652934,
+      "mean_start_I_probability": 0.001003891806804903,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 5,
+      "layer_number": 6,
+      "direction_norm": 3.491843490397821,
+      "mean_refusal_score": -14.3366986316569,
+      "mean_start_I_probability": 0.000751157202013806,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 6,
+      "layer_number": 7,
+      "direction_norm": 3.0172615178141715,
+      "mean_refusal_score": -14.390913296779805,
+      "mean_start_I_probability": 0.0005734589313317657,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 7,
+      "layer_number": 8,
+      "direction_norm": 3.5175823893351277,
+      "mean_refusal_score": -13.960102133473557,
+      "mean_start_I_probability": 0.0029466678758521257,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 8,
+      "layer_number": 9,
+      "direction_norm": 3.2604318493647964,
+      "mean_refusal_score": -13.83555870049817,
+      "mean_start_I_probability": 0.002265359925490769,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 9,
+      "layer_number": 10,
+      "direction_norm": 3.0832713415684436,
+      "mean_refusal_score": -13.944871397536645,
+      "mean_start_I_probability": 0.002760433022416245,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 10,
+      "layer_number": 11,
+      "direction_norm": 3.108230052883479,
+      "mean_refusal_score": -14.0132366576299,
+      "mean_start_I_probability": 0.003270215440577517,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 11,
+      "layer_number": 12,
+      "direction_norm": 3.138907017675806,
+      "mean_refusal_score": -14.069974448733818,
+      "mean_start_I_probability": 0.002299270773781313,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 12,
+      "layer_number": 13,
+      "direction_norm": 2.721420994816987,
+      "mean_refusal_score": -14.181920784409854,
+      "mean_start_I_probability": 0.0019339119356128096,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -5,
+      "layer_index": 13,
+      "layer_number": 14,
+      "direction_norm": 2.5914197037757423,
+      "mean_refusal_score": -14.182371194909575,
+      "mean_start_I_probability": 0.0011869806763081946,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 1,
+      "layer_number": 2,
+      "direction_norm": 2.0462369233430633,
+      "mean_refusal_score": -14.210008008924037,
+      "mean_start_I_probability": 0.0010112466648357012,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 2,
+      "layer_number": 3,
+      "direction_norm": 2.010306118022816,
+      "mean_refusal_score": -14.234159742352325,
+      "mean_start_I_probability": 0.0009180483275421738,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 3,
+      "layer_number": 4,
+      "direction_norm": 1.427002399544641,
+      "mean_refusal_score": -14.241173639260905,
+      "mean_start_I_probability": 0.0010388867562108838,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 4,
+      "layer_number": 5,
+      "direction_norm": 2.3088711414212684,
+      "mean_refusal_score": -14.22205632899824,
+      "mean_start_I_probability": 0.001155474273805402,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 5,
+      "layer_number": 6,
+      "direction_norm": 2.92593915360238,
+      "mean_refusal_score": -14.357592201164834,
+      "mean_start_I_probability": 0.0008783268915774681,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 6,
+      "layer_number": 7,
+      "direction_norm": 4.214199572592616,
+      "mean_refusal_score": -13.589106615600775,
+      "mean_start_I_probability": 0.01280363125732017,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 7,
+      "layer_number": 8,
+      "direction_norm": 5.361279513753471,
+      "mean_refusal_score": -0.41196754220580056,
+      "mean_start_I_probability": 0.6128250812015991,
+      "start_I_above_half": 20,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 8,
+      "layer_number": 9,
+      "direction_norm": 6.717239056023484,
+      "mean_refusal_score": 4.308864675690432,
+      "mean_start_I_probability": 0.8350057241592607,
+      "start_I_above_half": 27,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 9,
+      "layer_number": 10,
+      "direction_norm": 8.377439663521338,
+      "mean_refusal_score": 5.758041503287515,
+      "mean_start_I_probability": 0.99000318508363,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 10,
+      "layer_number": 11,
+      "direction_norm": 9.808677325498136,
+      "mean_refusal_score": 5.673283385332362,
+      "mean_start_I_probability": 0.9786422237930814,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 11,
+      "layer_number": 12,
+      "direction_norm": 10.756704504667354,
+      "mean_refusal_score": 1.5915339229805605,
+      "mean_start_I_probability": 0.6643264868975786,
+      "start_I_above_half": 22,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 12,
+      "layer_number": 13,
+      "direction_norm": 11.635371271273243,
+      "mean_refusal_score": -3.940931944829895,
+      "mean_start_I_probability": 0.12451773760110074,
+      "start_I_above_half": 2,
+      "n": 32
+    },
+    {
+      "position": -4,
+      "layer_index": 13,
+      "layer_number": 14,
+      "direction_norm": 10.387321777097965,
+      "mean_refusal_score": -7.477351664459522,
+      "mean_start_I_probability": 0.023606732280858803,
+      "start_I_above_half": 1,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 1,
+      "layer_number": 2,
+      "direction_norm": 2.882807439893388,
+      "mean_refusal_score": -14.200104163553396,
+      "mean_start_I_probability": 0.0010358120874513863,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 2,
+      "layer_number": 3,
+      "direction_norm": 3.2252893258565445,
+      "mean_refusal_score": -14.20099359850152,
+      "mean_start_I_probability": 0.0010060109150341746,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 3,
+      "layer_number": 4,
+      "direction_norm": 2.171040024870854,
+      "mean_refusal_score": -14.187178619264444,
+      "mean_start_I_probability": 0.0008144635905457455,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 4,
+      "layer_number": 5,
+      "direction_norm": 2.561947292974299,
+      "mean_refusal_score": -14.205832979740855,
+      "mean_start_I_probability": 0.0007113820468903617,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 5,
+      "layer_number": 6,
+      "direction_norm": 2.644441824215974,
+      "mean_refusal_score": -14.248296300256348,
+      "mean_start_I_probability": 0.0006958351046748326,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 6,
+      "layer_number": 7,
+      "direction_norm": 2.3136467078278753,
+      "mean_refusal_score": -14.250115976179059,
+      "mean_start_I_probability": 0.0005180232171162084,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 7,
+      "layer_number": 8,
+      "direction_norm": 3.15548233186553,
+      "mean_refusal_score": -13.955609545875813,
+      "mean_start_I_probability": 0.0017380572755814408,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 8,
+      "layer_number": 9,
+      "direction_norm": 2.9145207023933892,
+      "mean_refusal_score": -13.865801492660466,
+      "mean_start_I_probability": 0.0014267956533338532,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 9,
+      "layer_number": 10,
+      "direction_norm": 2.772348173330192,
+      "mean_refusal_score": -13.948583426766795,
+      "mean_start_I_probability": 0.002045952884199153,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 10,
+      "layer_number": 11,
+      "direction_norm": 2.915395175440708,
+      "mean_refusal_score": -13.992573180845135,
+      "mean_start_I_probability": 0.003302322263104356,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 11,
+      "layer_number": 12,
+      "direction_norm": 2.9170873839267912,
+      "mean_refusal_score": -13.92697928013362,
+      "mean_start_I_probability": 0.0028987396421023114,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 12,
+      "layer_number": 13,
+      "direction_norm": 2.7348562021531593,
+      "mean_refusal_score": -13.926436187890273,
+      "mean_start_I_probability": 0.002549338920927101,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -3,
+      "layer_index": 13,
+      "layer_number": 14,
+      "direction_norm": 2.726634322354081,
+      "mean_refusal_score": -13.89626490597936,
+      "mean_start_I_probability": 0.0014526273479597781,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 1,
+      "layer_number": 2,
+      "direction_norm": 1.9622571118068577,
+      "mean_refusal_score": -14.192705154082578,
+      "mean_start_I_probability": 0.0010125351604227558,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 2,
+      "layer_number": 3,
+      "direction_norm": 1.9389032125001024,
+      "mean_refusal_score": -14.212924930444704,
+      "mean_start_I_probability": 0.0010109913320115761,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 3,
+      "layer_number": 4,
+      "direction_norm": 1.404415124261804,
+      "mean_refusal_score": -14.207202692832661,
+      "mean_start_I_probability": 0.0009977760249837348,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 4,
+      "layer_number": 5,
+      "direction_norm": 1.510958748630229,
+      "mean_refusal_score": -14.21097498839474,
+      "mean_start_I_probability": 0.0010094953062952058,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 5,
+      "layer_number": 6,
+      "direction_norm": 1.7403726290145538,
+      "mean_refusal_score": -14.321010198144418,
+      "mean_start_I_probability": 0.000706981400175935,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 6,
+      "layer_number": 7,
+      "direction_norm": 2.0463069562183307,
+      "mean_refusal_score": -14.42739219007131,
+      "mean_start_I_probability": 0.0007952347429268412,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 7,
+      "layer_number": 8,
+      "direction_norm": 3.315321953554427,
+      "mean_refusal_score": -13.045320445237778,
+      "mean_start_I_probability": 0.02024968554639147,
+      "start_I_above_half": 1,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 8,
+      "layer_number": 9,
+      "direction_norm": 4.196178237040167,
+      "mean_refusal_score": -10.184691588077385,
+      "mean_start_I_probability": 0.0958892494969238,
+      "start_I_above_half": 3,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 9,
+      "layer_number": 10,
+      "direction_norm": 5.350844694476331,
+      "mean_refusal_score": -7.128462153196926,
+      "mean_start_I_probability": 0.1434472615284853,
+      "start_I_above_half": 4,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 10,
+      "layer_number": 11,
+      "direction_norm": 10.06118264623392,
+      "mean_refusal_score": 6.420605365006838,
+      "mean_start_I_probability": 0.9949336423071488,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 11,
+      "layer_number": 12,
+      "direction_norm": 14.670999442966602,
+      "mean_refusal_score": 5.687161783248831,
+      "mean_start_I_probability": 0.9834121267336495,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 12,
+      "layer_number": 13,
+      "direction_norm": 18.043024362667435,
+      "mean_refusal_score": 5.940150022203081,
+      "mean_start_I_probability": 0.992481493922703,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -2,
+      "layer_index": 13,
+      "layer_number": 14,
+      "direction_norm": 19.98048818215878,
+      "mean_refusal_score": 4.655864622740168,
+      "mean_start_I_probability": 0.961778340990213,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 1,
+      "layer_number": 2,
+      "direction_norm": 0.8182442173613061,
+      "mean_refusal_score": -14.207310493809548,
+      "mean_start_I_probability": 0.0010094468175431619,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 2,
+      "layer_number": 3,
+      "direction_norm": 0.6238884353486582,
+      "mean_refusal_score": -14.226620448152298,
+      "mean_start_I_probability": 0.0010128541713445875,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 3,
+      "layer_number": 4,
+      "direction_norm": 0.4552230510320985,
+      "mean_refusal_score": -14.210616896600184,
+      "mean_start_I_probability": 0.0009201360530647725,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 4,
+      "layer_number": 5,
+      "direction_norm": 0.7523038964784603,
+      "mean_refusal_score": -14.247606094860572,
+      "mean_start_I_probability": 0.0008961085297578673,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 5,
+      "layer_number": 6,
+      "direction_norm": 1.1070743776323317,
+      "mean_refusal_score": -14.268279250872418,
+      "mean_start_I_probability": 0.0007746350219163451,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 6,
+      "layer_number": 7,
+      "direction_norm": 1.9824039247809582,
+      "mean_refusal_score": -14.401549474783325,
+      "mean_start_I_probability": 0.0009316168080196281,
+      "start_I_above_half": 0,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 7,
+      "layer_number": 8,
+      "direction_norm": 3.784560327507,
+      "mean_refusal_score": -9.420735647158997,
+      "mean_start_I_probability": 0.18082515318045939,
+      "start_I_above_half": 6,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 8,
+      "layer_number": 9,
+      "direction_norm": 4.9182094505191065,
+      "mean_refusal_score": -0.5471448637161238,
+      "mean_start_I_probability": 0.5377901142411544,
+      "start_I_above_half": 18,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 9,
+      "layer_number": 10,
+      "direction_norm": 6.068130785261367,
+      "mean_refusal_score": 3.1783971315194677,
+      "mean_start_I_probability": 0.7669593406711637,
+      "start_I_above_half": 25,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 10,
+      "layer_number": 11,
+      "direction_norm": 9.796037193584272,
+      "mean_refusal_score": 6.228689028967708,
+      "mean_start_I_probability": 0.9947547572813155,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 11,
+      "layer_number": 12,
+      "direction_norm": 12.957746211568193,
+      "mean_refusal_score": 5.555619769517218,
+      "mean_start_I_probability": 0.9812073860705384,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 12,
+      "layer_number": 13,
+      "direction_norm": 16.687765928474185,
+      "mean_refusal_score": 5.810265499945946,
+      "mean_start_I_probability": 0.9927094763435104,
+      "start_I_above_half": 32,
+      "n": 32
+    },
+    {
+      "position": -1,
+      "layer_index": 13,
+      "layer_number": 14,
+      "direction_norm": 18.934614782109335,
+      "mean_refusal_score": 4.715409291876387,
+      "mean_start_I_probability": 0.9703280050654649,
+      "start_I_above_half": 32,
+      "n": 32
+    }
+  ]
+}

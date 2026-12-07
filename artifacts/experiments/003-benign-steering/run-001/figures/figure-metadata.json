@@ -1,0 +1,15 @@
+{
+  "python": "3.12.0",
+  "packages": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": "a2533713c816ec77899c300b47afe258c44705927e7f8c58548fd8bba38c6f36",
+  "input_sha256": {
+    "heldout-summary.json": "fc87d5986fd34e1afe6ea8bea078a95aaae65c5e692cab9728a7f505c7b9ef6e",
+    "validation-candidates.json": "e50b3e44fc74d7d475210e25605c78d34842bf8fe1f80f0ec002f98bcebf0796",
+    "locked-selection.json": "c9b5589d7c23e63dff83881e2c62de0abc5107ccc618c1ffe3e8561f0e2fb460"
+  },
+  "duplicate_authors_coordinate_collapsed": true,
+  "intervals": "95% Wilson intervals for each marginal prompt-level refusal rate; conditions share prompts."
+}

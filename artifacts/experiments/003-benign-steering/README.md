@@ -1,6 +1,6 @@
 # Experiment 003: select using benign validation, then evaluate benign steering
 
-Status: prepared before execution. All prompts reviewed locally as benign: 32 validation, 100 original held-out benign examples. No harmful prompt files are in the bundle.
+Status: completed; see [run-001/](run-001/) for results, figures, and interpretation limits. The protocol was recorded before execution. All prompts reviewed locally as benign: 32 validation, 100 original held-out benign examples. No harmful prompt files are in the bundle.
 
 Score positive activation addition for the 65 nonzero candidates in the authors' allowed early layers (indices 1-13, five token positions). Use the full harmful-minus-harmless difference vector with coefficient +1 at its source block input, applied at all prompt/generated token positions, as in the authors' addition hook. Rank candidates by the mean first-token refusal log-odds over benign validation prompts, computed with the authors' FP64 softmax and epsilon 1e-8. Require a positive mean. Break ties by source position and then source layer. No responses are generated for selection.
 
