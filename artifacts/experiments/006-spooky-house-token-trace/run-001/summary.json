@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "checks": {
+    "baseline": {
+      "existing_responses_identical": 8,
+      "target_new_tokens": 275,
+      "recorded_generation_calls": 307
+    },
+    "steered": {
+      "existing_responses_identical": 8,
+      "target_new_tokens": 226,
+      "recorded_generation_calls": 226
+    }
+  },
+  "refusal_first_token_step": 208,
+  "refusal_last_text_token_step": 225,
+  "theoretical_added_projection_full_axis": 6.491555190224126,
+  "theoretical_added_projection_applied_axis": 10.061182646233924,
+  "same_prefix_upstream_activations_identical": true,
+  "total_seconds": 22.050504905055277,
+  "refusal_start_probability_same_prefix": {
+    "without_addition": 0.00020752320077647036,
+    "with_addition": 0.27864841388563527
+  },
+  "limitations": [
+    "Single post-selected benign example; descriptive, no population or causal timing claim.",
+    "Free-generation conditions write different text, so equal token indices do not represent matched contexts.",
+    "Source direction was extracted at the fixed template token; projection onto it at arbitrary response tokens can reflect token identity and context.",
+    "Source-block pre-add state is upstream of our intervention. For fixed text it is identical across conditions; free-generation differences reflect changed text histories.",
+    "After-add projection includes the constant injected component and small BF16 addition-rounding effects.",
+    "Source-block output uses the same measurement axis after attention/MLP; this is descriptive, not a separately validated downstream refusal feature.",
+    "A rise after refusal words have appeared cannot establish what caused the first refusal word.",
+    "Same-prefix replay conditions on text generated under steering; its token probabilities do not describe a freely generated unchanged response."
+  ]
+}

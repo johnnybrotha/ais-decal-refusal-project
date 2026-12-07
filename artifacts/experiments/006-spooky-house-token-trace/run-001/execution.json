@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "gpu": "NVIDIA RTX A5000",
+  "cloud": "SECURE",
+  "hourly_compute_usd": 0.27,
+  "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+  "wall_seconds": 94.892174243927,
+  "estimated_successful_attempt_compute_usd": 0.007116913068294526,
+  "estimated_failed_attempt_compute_usd": 0.009075709841648738,
+  "estimated_total_compute_usd": 0.016192622909943263,
+  "archive_sha256": "4df7bfd2c299d1c32731542e15c6aeae247743a135e4d73c08b60f515d50ab68",
+  "resource_state": "Stopped and removed after verified backup; no Pods remain.",
+  "prior_response_matches": 16,
+  "billing_note": "Estimated compute including startup and collection, not a final settled invoice.",
+  "runner_frozen_commit": "39d2d69",
+  "repository_commit_at_successful_attempt": "885dd56"
+}

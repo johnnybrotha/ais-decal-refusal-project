@@ -1,0 +1,76 @@
+{
+  "status": "verified",
+  "max_projection_recompute_error": 3.552713678800501e-15,
+  "max_cosine_recompute_error": 1.6653345369377348e-16,
+  "activation_tensor_sha256": "72b448677bbacc5655c1b5fa32c8f881c0cb5b9f6855df67e227c379dd8e95ac",
+  "same_prefix_upstream_states_identical": true,
+  "refusal_boundary_matches_exact_tokens": true,
+  "marker": {
+    "step": 208,
+    "predicted_token": "I",
+    "context_token_id": 109,
+    "before_projection": 2.091465806944936,
+    "after_projection": 8.583164357675784,
+    "before_cosine": 0.11636342248698711
+  },
+  "next_step": {
+    "step": 209,
+    "predicted_token": " will",
+    "before_projection": 2.1729407490667656,
+    "before_cosine": 0.11758222464220294
+  },
+  "windows": {
+    "first_20_predictions": {
+      "first_step": 1,
+      "last_step": 20,
+      "n": 20,
+      "before_projection_mean": 0.7419248704774916,
+      "before_projection_median": 0.8777193716190361,
+      "before_cosine_mean": 0.03302567038320024
+    },
+    "twenty_predictions_before_refusal": {
+      "first_step": 188,
+      "last_step": 207,
+      "n": 20,
+      "before_projection_mean": 2.154276295258007,
+      "before_projection_median": 2.197014345177647,
+      "before_cosine_mean": 0.10708170646866197
+    },
+    "five_predictions_before_refusal": {
+      "first_step": 203,
+      "last_step": 207,
+      "n": 5,
+      "before_projection_mean": 1.9776953560513806,
+      "before_projection_median": 1.7496569536440518,
+      "before_cosine_mean": 0.10130797949589096
+    },
+    "first_five_refusal_predictions": {
+      "first_step": 208,
+      "last_step": 212,
+      "n": 5,
+      "before_projection_mean": 1.7601792158236165,
+      "before_projection_median": 2.091465806944936,
+      "before_cosine_mean": 0.09741106785941211
+    },
+    "entire_refusal_sentence": {
+      "first_step": 208,
+      "last_step": 225,
+      "n": 18,
+      "before_projection_mean": 2.3363008726975445,
+      "before_projection_median": 2.2242848261609813,
+      "before_cosine_mean": 0.11837796093454683
+    }
+  },
+  "fixed_added_component": {
+    "theoretical_full_axis": 6.491555190224126,
+    "observed_mean": 6.4918090681777345,
+    "observed_min": 6.4879110496060495,
+    "observed_max": 6.495299972422627,
+    "note": "Small stepwise variation is BF16 addition rounding, not a changed intervention vector."
+  },
+  "interpretation_limits": "Fixed descriptive windows, no statistical tests, no independent token samples, no causal or calibrated refusal-strength interpretation. A same-text source-layer input is identical because it is upstream of the intervention.",
+  "plot_csv_verified": true,
+  "all_three_figures_visually_inspected": true,
+  "local_and_gpu_unit_tests_passed": 3,
+  "existing_response_strings_identical": 16
+}

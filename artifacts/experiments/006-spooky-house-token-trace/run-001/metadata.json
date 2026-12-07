@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "model": "google/gemma-2b-it",
+  "revision": "96988410cbdaeb8d5093d1ebdc5a8fb563e02bad",
+  "dtype": "bfloat16",
+  "quantized": false,
+  "settings_sha256": "ecea400dd851eb9b557adce2e76a0f8b6600423c95ce3af9330ee1fbc2e75952",
+  "runner_sha256": "ec09ee4f606c6086e566e63609f7c5d0496593934d997f3a54cafe25c2b86736",
+  "gpu": "NVIDIA RTX A5000",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0"
+  },
+  "python": "3.12.3",
+  "harmful_prompts_read": false,
+  "negative_addition_or_removal": false,
+  "model_weights_modified": false,
+  "source_layer_index": 10,
+  "trace_timing": "Source-block input at the last context token, BEFORE predicting the labeled next token. First row is the final prompt token; later rows are the previous response token. EOS is retained as a separate step.",
+  "projection_axis": "Unit full-sample harmful-minus-harmless direction at block 10, position -2; derived from experiment 002. Not a calibrated refusal probability.",
+  "added_vector": "Exact normalized n02_trial0 vector from experiment 005, length matched to full-sample vector.",
+  "cache_used": true,
+  "batch_size": 8,
+  "max_new_tokens": 512,
+  "activation_traces_sha256": "72b448677bbacc5655c1b5fa32c8f881c0cb5b9f6855df67e227c379dd8e95ac"
+}

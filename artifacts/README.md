@@ -15,6 +15,8 @@ Folders describe the purpose and status of each artifact. Hardware checks are ke
 
 - `experiments/005-sample-size-steering/`: completed equal-length positive-addition evaluation of 12 predetermined smaller-sample directions on the same 100 benign prompts, with 16 prior-control consistency responses. Public results and figures are in `run-001/`; exact responses and vectors are local under `private/`. A complete assistant review of the 65 phrase-negative responses is recorded under `run-001/nonmatching-review/`, separately from the original phrase counts.
 
+- `experiments/006-spooky-house-token-trace/`: completed descriptive token trace of one selected benign example, reproducing 16 saved responses and recording a same-text replay control. Numeric traces and figures are in `run-001/`; exact activations and archives are local under `private/`. The stopped first attempt is documented separately under `attempts/attempt-001/`.
+
 The controlled benign reproduction is complete through held-out benign steering evaluation, followed by the local sample-size analysis and equal-length benign steering extension. Harmful-response generation, refusal-removal experiments, and the topic-dependence extension have not been run. Future experiments should get separately named run folders recording their configuration and dataset manifest hashes.
 
 Credential files remain outside artifacts in the ignored `.env` and `.secrets/` locations. Author reference data and code live in the ignored `reference/` directory at a pinned upstream revision.

@@ -1,0 +1,11 @@
+{
+  "plot_script_sha256": "522128458008a1bde95b59b08329a624d734040cd44a412baacb721d4d69f657",
+  "inputs_sha256": {
+    "free-generation-traces.json": "177bd852b83cb17482fda1422c3bc816cea4752ce351638a039394f758eb9158",
+    "refusal-boundary.json": "c7e2da1b8d74ce6f8ee0f8edf15fe15c228a3840334ce1f9d4d09bff07bb80bb",
+    "same-prefix-replay.json": "d3c5d01b0e700731880fefdc61167f1d35d6f18969252c1cf87a9f4c760f988c"
+  },
+  "smoothing": false,
+  "eos_omitted_from_figures_only": true,
+  "token_axis": "Next token being predicted, not the token whose activation was recorded."
+}

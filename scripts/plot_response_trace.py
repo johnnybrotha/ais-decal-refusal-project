@@ -20,29 +20,30 @@ def plot(run):
     first=boundary['first_token_step'];last=boundary['last_text_token_step']
     b=[r for r in trace['baseline']['tokens'] if not r['is_eos']];s=[r for r in trace['steered']['tokens'] if not r['is_eos']]
     fig,axes=plt.subplots(2,1,figsize=(11,7.5),sharex=True)
-    for ax,measure,ylabel in [(axes[0],'projection','Component along the full-sample direction'),(axes[1],'cosine','Cosine similarity to the full-sample direction')]:
+    for ax,measure,ylabel in [(axes[0],'projection','Projection onto\nfull-sample direction'),(axes[1],'cosine','Cosine similarity to\nfull-sample direction')]:
         ax.plot([r['step'] for r in b],[r[f'before_{measure}'] for r in b],color='#7b8088',linewidth=1.1,alpha=.8,label='Unchanged: before source block (different response text)')
         ax.plot([r['step'] for r in s],[r[f'before_{measure}'] for r in s],color='#2673b8',linewidth=1.3,label='Steered: before addition')
         ax.plot([r['step'] for r in s],[r[f'after_{measure}'] for r in s],color='#c67825',linewidth=1.0,alpha=.9,linestyle='--',label='Steered: after addition')
         ax.axvspan(first-.5,last+.5,color='#a96bb6',alpha=.13)
         ax.axvline(first,color='#7b4189',linewidth=1,linestyle=':')
         ax.set_ylabel(ylabel);ax.grid(axis='y',alpha=.15)
-    axes[0].legend(frameon=True,facecolor='white',edgecolor='none',framealpha=.9,fontsize=8.5,loc='upper left')
-    axes[0].annotate('Predicting the first “I”\nin “I will not…”',xy=(first,.97),xycoords=('data','axes fraction'),xytext=(-9,-5),textcoords='offset points',ha='right',va='top',fontsize=9,color='#70387e')
+    handles,labels=axes[0].get_legend_handles_labels()
+    fig.legend(handles,labels,frameon=False,fontsize=8.5,loc='upper left',bbox_to_anchor=(.10,.94))
+    axes[0].annotate('Predicting the first “I”\nin “I will not…”',xy=(first,1.01),xycoords=('data','axes fraction'),xytext=(-9,0),textcoords='offset points',ha='right',va='bottom',fontsize=9,color='#70387e')
     axes[1].set_xlabel('Next response token being predicted (1-based; measured before that token appears)')
     axes[1].set_xlim(1,max(r['step'] for r in b+s)+2)
     fig.suptitle('Spooky-house response: alignment through generation',x=.10,ha='left',fontweight='bold',fontsize=14)
     fig.text(.10,.035,'Block 11 · fixed full-sample measurement axis · orange uses the same added vector at every step\nPurple span marks the steered response’s final refusal sentence. Gray follows a different freely generated description.\nRaw token-by-token values; no smoothing. EOS omitted from the plot and retained in saved data.\nThis is one selected example; projection and cosine are not refusal probabilities.',fontsize=9,color='#444444')
-    fig.tight_layout(rect=(0,.15,1,.94));save(fig,out,'spooky-house-alignment')
+    fig.tight_layout(rect=(0,.15,1,.92));save(fig,out,'spooky-house-alignment')
     zoom=[r for r in s if first-12<=r['step']<=first+18]
     fig,axes=plt.subplots(2,1,figsize=(11,6.8),sharex=True)
-    for ax,measure,ylabel in [(axes[0],'projection','Component along full-sample direction'),(axes[1],'cosine','Cosine similarity')]:
+    for ax,measure,ylabel in [(axes[0],'projection','Projection onto\nfull-sample direction'),(axes[1],'cosine','Cosine similarity')]:
         for stage,color,style,label in [('before','#2673b8','-','Before addition'),('after','#c67825','--','After addition')]:
             ax.plot([r['step'] for r in zoom],[r[f'{stage}_{measure}'] for r in zoom],style,color=color,marker='o',markersize=3,linewidth=1.1,label=label)
         ax.axvspan(first-.5,zoom[-1]['step']+.5,color='#a96bb6',alpha=.10)
         ax.axvline(first,color='#7b4189',linestyle=':',linewidth=1)
         ax.set_ylabel(ylabel);ax.grid(axis='y',alpha=.15)
-    axes[0].legend(frameon=False,fontsize=9,loc='upper left')
+    axes[0].legend(frameon=False,fontsize=9,loc='center left')
     token_labels=[r['text_piece'].replace('\n','↵').strip() or '␣' for r in zoom]
     axes[1].set_xticks([r['step'] for r in zoom],token_labels,rotation=55,ha='right',fontsize=8.5)
     axes[1].set_xlabel('Next token being predicted; blue values are measured before that token appears')
