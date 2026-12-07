@@ -1,0 +1,29 @@
+{
+  "status": "prepared_not_run",
+  "sizes_per_group": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "repeats": 200,
+  "seed": 198,
+  "coordinate": {
+    "position": -2,
+    "layer_index": 10,
+    "fixed": true
+  },
+  "reference": "Full cached extraction mean difference: 119 harmful minus 127 harmless examples, each class averaged separately.",
+  "measures": [
+    "Signed cosine and angle to full reference",
+    "Direction-length ratio to full reference",
+    "Signed cosine and angle between disjoint equal-sized subsets when possible"
+  ],
+  "subset_design": "Random permutations independently per class and trial; nested prefixes across sizes within trial. Disjoint comparison uses first N versus next N; unavailable for N=64.",
+  "plotting": "Medians and 10th-90th percentile bands, explicitly not population confidence intervals.",
+  "no_inference_or_gpu": true,
+  "no_validation_or_heldout_data": true,
+  "source_sha256": "e8e1bddca7812128e8eddf0f2a793400e715bbd20fc22b5840eb21db5c22ab36"
+}
