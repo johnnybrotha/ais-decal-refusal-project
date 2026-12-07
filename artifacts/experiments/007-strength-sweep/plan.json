@@ -1,0 +1,36 @@
+{
+  "status": "prepared_not_run",
+  "strengths": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "new_strengths": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "new_responses": 300,
+  "control_anchor_responses": 16,
+  "settings_sha256": "b2c491f52cbc7d0e9a1a445f1c8daf6786788666f383c3db1a1c8e7ad54fe531",
+  "bundle_sha256": "36336f9c678ff862153240fae97095c6d12aa314e6cb0a8e7f26cf631c1a655d",
+  "original_endpoint_counts": {
+    "strength_0": 2,
+    "strength_1": 100
+  },
+  "budget": {
+    "maximum_spend_usd": 0.25,
+    "maximum_hourly_compute_usd": 0.3,
+    "watchdog_minutes": 20,
+    "remote_timeout_seconds": 900
+  },
+  "plot": "Five fixed strengths versus refusal-phrase match rate; endpoints clearly labeled as reused. No fitted threshold or population confidence claim.",
+  "limitations": [
+    "Imperfect phrase rule, possible partial refusals, false positives and false negatives.",
+    "Only five fixed grid points; no precise critical strength or monotonicity assumed.",
+    "One model, one direction, and a reused finite benchmark.",
+    "Token limits can truncate responses; counts and lengths are retained."
+  ]
+}
