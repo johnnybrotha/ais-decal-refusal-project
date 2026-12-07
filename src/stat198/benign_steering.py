@@ -56,9 +56,13 @@ def addition(block,vector):
     if vector is None:
         yield
         return
+    converted=None
     def hook(module,args):
+        nonlocal converted
         x=args[0]
-        return (x+vector.to(x),*args[1:])
+        if converted is None or converted.device!=x.device or converted.dtype!=x.dtype:
+            converted=vector.to(x)
+        return (x+converted,*args[1:])
     handle=block.register_forward_pre_hook(hook)
     try:
         yield

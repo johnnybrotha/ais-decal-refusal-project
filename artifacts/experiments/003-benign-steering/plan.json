@@ -60,7 +60,7 @@
     "src/stat198/data.py": "886fd23332cff8f1ae660b5a21e427b08ff7e3d43e9763099c735eedc6c1b8d7",
     "src/stat198/smoke.py": "aecc3f50ee25d7cc3a0e75b1b6b4c48de8015c83bf73f29a8c57163271214c93",
     "src/stat198/check_refusals.py": "61c8cfd306a786c800f81d3355a7f0ffc1805cd43d4b3bc97ce6646be5ca243a",
-    "src/stat198/benign_steering.py": "49e758e5209725b2018508b0659428a07aa9580e84587c3fd5033292db65fa71",
+    "src/stat198/benign_steering.py": "1e6442415ef9b4757a7e79c0b0be8269dd87987b8e22cce53c42c0cf0aebd92b",
     "tests/test_steering_math_torch.py": "8d19000aa945c89bd048ec73fd6a95fe5b9d8e1a3df7e8f171f58ff438497356",
     "data/manifest.json": "d35750f19b678e1245765e3305440cf56c30319b889a3397f926288f280112e0",
     "data/split-ids.json": "4e20e6eaa5bb78aff0adef91d6c6cbd24f43c0fb2138dbdeb2eee45f750946a7",
