@@ -1,0 +1,129 @@
+{
+  "status": "prepared_not_run",
+  "settings_sha256": "9794e2d74c50d3614ad9fa89f4e3597b546199a29eb56ff3e97eadf37ecdc0d7",
+  "bundle_sha256": "dde80485e3650efd974faf7407035756fcacd19c405d1dbc61dd0d55e3c368c3",
+  "n_conditions": 12,
+  "responses_per_condition": 100,
+  "additional_anchor_responses": 16,
+  "exact_equal_length_before_bfloat16_cast": true,
+  "conditions": [
+    {
+      "name": "n02_trial0",
+      "n_per_group": 2,
+      "trial": 0,
+      "raw_vector_norm": 11.584702311728238,
+      "normalized_vector_norm": 10.061182646233918,
+      "cosine_to_full": 0.6452079659496124,
+      "angle_to_full_degrees": 49.81873016798728
+    },
+    {
+      "name": "n02_trial1",
+      "n_per_group": 2,
+      "trial": 1,
+      "raw_vector_norm": 10.66078398420732,
+      "normalized_vector_norm": 10.06118264623392,
+      "cosine_to_full": 0.6744348616914378,
+      "angle_to_full_degrees": 47.58972066601304
+    },
+    {
+      "name": "n02_trial2",
+      "n_per_group": 2,
+      "trial": 2,
+      "raw_vector_norm": 13.392181320807182,
+      "normalized_vector_norm": 10.061182646233917,
+      "cosine_to_full": 0.8508841914728078,
+      "angle_to_full_degrees": 31.69203046534064
+    },
+    {
+      "name": "n08_trial0",
+      "n_per_group": 8,
+      "trial": 0,
+      "raw_vector_norm": 10.703518542590823,
+      "normalized_vector_norm": 10.061182646233929,
+      "cosine_to_full": 0.9363982018009158,
+      "angle_to_full_degrees": 20.54477899848979
+    },
+    {
+      "name": "n08_trial1",
+      "n_per_group": 8,
+      "trial": 1,
+      "raw_vector_norm": 8.921580758600356,
+      "normalized_vector_norm": 10.061182646233926,
+      "cosine_to_full": 0.9017780041848329,
+      "angle_to_full_degrees": 25.607228847222032
+    },
+    {
+      "name": "n08_trial2",
+      "n_per_group": 8,
+      "trial": 2,
+      "raw_vector_norm": 11.805651674104709,
+      "normalized_vector_norm": 10.06118264623392,
+      "cosine_to_full": 0.9382383527227767,
+      "angle_to_full_degrees": 20.242215464924197
+    },
+    {
+      "name": "n32_trial0",
+      "n_per_group": 32,
+      "trial": 0,
+      "raw_vector_norm": 9.604227338656317,
+      "normalized_vector_norm": 10.061182646233922,
+      "cosine_to_full": 0.9794594640968768,
+      "angle_to_full_degrees": 11.632946143929631
+    },
+    {
+      "name": "n32_trial1",
+      "n_per_group": 32,
+      "trial": 1,
+      "raw_vector_norm": 9.667712413563295,
+      "normalized_vector_norm": 10.061182646233918,
+      "cosine_to_full": 0.9870363586256655,
+      "angle_to_full_degrees": 9.235734148991089
+    },
+    {
+      "name": "n32_trial2",
+      "n_per_group": 32,
+      "trial": 2,
+      "raw_vector_norm": 9.91220172313218,
+      "normalized_vector_norm": 10.061182646233918,
+      "cosine_to_full": 0.9799033855570172,
+      "angle_to_full_degrees": 11.506125215420054
+    },
+    {
+      "name": "n64_trial0",
+      "n_per_group": 64,
+      "trial": 0,
+      "raw_vector_norm": 10.094513596688556,
+      "normalized_vector_norm": 10.061182646233924,
+      "cosine_to_full": 0.9933834238164844,
+      "angle_to_full_degrees": 6.59468478464691
+    },
+    {
+      "name": "n64_trial1",
+      "n_per_group": 64,
+      "trial": 1,
+      "raw_vector_norm": 9.917011425521753,
+      "normalized_vector_norm": 10.06118264623392,
+      "cosine_to_full": 0.9953689553737988,
+      "angle_to_full_degrees": 5.516261664774382
+    },
+    {
+      "name": "n64_trial2",
+      "n_per_group": 64,
+      "trial": 2,
+      "raw_vector_norm": 9.848167169677305,
+      "normalized_vector_norm": 10.061182646233913,
+      "cosine_to_full": 0.9953010268876797,
+      "angle_to_full_degrees": 5.556602352267359
+    }
+  ],
+  "budget": {
+    "maximum_spend_usd": 0.25,
+    "maximum_hourly_compute_usd": 0.5,
+    "watchdog_minutes": 25,
+    "remote_timeout_seconds": 1200
+  },
+  "unchanged_or_full_response_baselines_rerun": false,
+  "control_anchors_rerun": true,
+  "interpretation": "Fixed source coordinate and added vector length: compare behavioral effects of orientation estimates from smaller samples. No selection on benchmark results.",
+  "uncertainty": "Only three resampled vectors per size; nested subsets across sizes and reused finite pool. No independence or unseen-test claim."
+}
