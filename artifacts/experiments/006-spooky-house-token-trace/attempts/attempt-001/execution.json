@@ -1,0 +1,12 @@
+{
+  "status": "failed_reproduction_check",
+  "gpu": "NVIDIA RTX A4500",
+  "cloud": "COMMUNITY",
+  "hourly_compute_usd": 0.19,
+  "estimated_compute_cost_usd": 0.009075709841648738,
+  "archive_sha256": "31507556c56d9ec9da8f680eb5ff2109f73b4acde48efa9cef5e7a230fd35c0a",
+  "resource_state": "Stopped and removed; verified local log/archive backup.",
+  "error": "Unchanged baseline response for batch row 1 differed from the saved original. No trace interpreted.",
+  "source_commit": "39d2d69",
+  "retry": "Same frozen experiment, restricted to the original RTX A5000 hardware type."
+}
