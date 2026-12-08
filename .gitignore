@@ -18,3 +18,15 @@ work/
 artifacts/**/raw/
 
 artifacts/**/private/
+
+# Credential files and private keys
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
