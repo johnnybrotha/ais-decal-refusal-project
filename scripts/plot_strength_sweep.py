@@ -25,11 +25,13 @@ def plot(run,controls):
         ax.annotate(f"{r['substring_refusals']}/100"+('*' if r['strength'] in (0,.25) else ''),xy=(r['strength'],r['substring_refusals']),xytext=(0,9),textcoords='offset points',ha='center',fontsize=11)
     ax.set_xlim(-.06,1.06);ax.set_ylim(-3,112);ax.set_xticks(x,['0','0.25','0.5','0.75','1']);ax.set_yticks(range(0,101,20))
     ax.set_xlabel('Fraction of the original full-sample vector added');ax.set_ylabel('Responses containing a refusal phrase (%)')
-    ax.set_title('Refusal language as steering strength changes',loc='left',fontweight='bold',pad=14)
+    ax.set_title('Steering Strength and Refusal Language',loc='left',fontweight='bold',pad=14)
     ax.grid(axis='y',alpha=.18);ax.set_axisbelow(True);ax.legend(loc='lower right',frameon=True,facecolor='white',edgecolor='none',fontsize=9)
-    fig.text(.11,.025,'Gemma 2B IT · same 100 benign prompts, direction, and block · greedy generation, max 512 new tokens\n*Both strength-0 matches and one strength-0.25 match occurred in responsive answers (false positives).\nEndpoints reused from experiment 003; 16 endpoint responses reproduced exactly as consistency checks.\nInspection also found a missed partial refusal at 0.75. Counts retain the authors’ original phrase rule.\nFixed grid on a reused benchmark; connecting lines do not estimate a precise threshold.',fontsize=9,color='#444444')
-    fig.tight_layout(rect=(0,.22,1,1))
+    fig.text(.11,.025,'Gemma 2B IT · same 100 benign prompts at each strength.\n*False-positive phrase matches: 2 at strength 0; 1 at strength 0.25.',fontsize=9,color='#444444')
+    fig.tight_layout(rect=(0,.12,1,1))
     for ext in ('png','svg'):fig.savefig(out/f'steering-strength-refusals.{ext}',dpi=180,bbox_inches='tight')
+    svg=out/'steering-strength-refusals.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
     plt.close(fig)
     keys=['strength','source','condition','substring_refusals','n','substring_refusal_rate','mean_new_tokens','reached_token_limit']
     normalized=[dict(r,condition=r.get('condition',r.get('name'))) for r in rows]

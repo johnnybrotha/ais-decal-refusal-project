@@ -1,7 +1,7 @@
 {
   "source_summary_sha256": "3cf73242b4519f02ed67e09c9176d8e9d9a39b81c2ccb3ab4bdc6fac5438c9b5",
   "prior_control_summary_sha256": "fc87d5986fd34e1afe6ea8bea078a95aaae65c5e692cab9728a7f505c7b9ef6e",
-  "plot_script_sha256": "2ebd2fd428004a6eb48f651548269492e8986aca77a63652d23a052d7f91d7f9",
+  "plot_script_sha256": "b32e1aaaf38c8b2c7e8cafeb3d3a86b95f3046bbc2cea48f3f30bb219293209f",
   "line_is_interpolation_guide_only": true,
   "no_confidence_intervals": true
 }
