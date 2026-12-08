@@ -1,6 +1,6 @@
 # GPU workflow: RunPod with local development
 
-Jonathan chose RunPod to allow terminal operation while keeping all development in this repository. Colab is a fallback, not a dependency. The initial session completed successfully; no main experiment has been run.
+Jonathan chose RunPod to allow terminal operation while keeping all development in this repository. Colab is a fallback, not a dependency. The setup check and the main benign steering experiments are complete; see the [saved experiment records](../artifacts/README.md).
 
 ## Verified first session
 
@@ -24,13 +24,13 @@ Jonathan chose RunPod to allow terminal operation while keeping all development 
 - A local independent watchdog requested Pod shutdown after 20 minutes if normal collection did not finish. It was cancelled only after the API confirmed the Pod was stopped. This is a process on the Mac, not a provider-enforced spending cap; it cannot operate while the Mac is asleep, offline, or shut down.
 - First-session spend ceiling: $1. Estimated compute from creation through verified stop was approximately $0.019. Initial balance snapshots showed about $0.015 deducted; detailed billing had not settled. These are estimates/snapshots, not a final invoice.
 
-## Next session
+## Repeating the setup check
 
-Fresh extraction/validation sets and the two original evaluation benchmarks are prepared under `artifacts/datasets/seed-198-v1/`. Review the data manifest with Jonathan before applying model-based filtering or extracting directions. The initial timing benchmark used synthetic benign inputs at 128 and 256 tokens, batch sizes 1 and 4; it does not establish runtime for longer corpus prompts, generation, or candidate selection.
+Prepared dataset manifests and completed experimental records are indexed in [artifacts/README.md](../artifacts/README.md). The initial synthetic timings describe forward passes at 128 and 256 tokens, not the later generation workloads.
 
-Use `python -m stat198.smoke --out <new-output-directory> --revision <full-model-commit>` for the verified setup check. Dependencies and `HF_TOKEN` must already be available. The command performs CUDA forward passes only. Outputs must be backed up outside the Pod before removal.
+Use `python -m stat198.smoke --out <new-output-directory> --revision <full-model-commit>` for the verified setup check. Dependencies and `HF_TOKEN` must already be available. It performs CUDA forward passes only. Download and verify its outputs before removing a Pod.
 
-The older `stat198.probe` is an unexecuted scaffold for extraction-data forward passes; it is not needed for the benign setup check. Main representation analysis, validation selection, and benign steering remain unimplemented.
+The older `stat198.probe` remains a preliminary forward-pass scaffold. Completed representation analysis uses `stat198.extract_directions`; candidate selection and benign positive steering use `stat198.benign_steering`. Their exact inputs, run metadata, and result files are documented in the corresponding experiment folders.
 
 ## Software placement learned in experiment 002
 

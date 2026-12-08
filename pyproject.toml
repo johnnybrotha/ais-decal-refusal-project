@@ -4,6 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ais-decal-refusal-project"
+description = "Refusal representations and benign prompt steering in Gemma 2B IT for AI Safety DeCal."
 version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = []
